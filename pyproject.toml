@@ -1,13 +1,16 @@
 [project]
 name = "taskforge"
 version = "0.1.0"
-description = "A small hand-labeled benchmark that measures how often code graders accept buggy answers and reject correct ones."
+description = "A small labeled benchmark that measures how often code graders accept buggy answers and reject correct ones."
 readme = "README.md"
 requires-python = ">=3.12"  # sum() of floats is compensated from 3.12
 dependencies = []
 
 [project.scripts]
 taskforge = "taskforge.__main__:main"
+
+[project.optional-dependencies]
+experiment = ["anthropic>=2.21,<3"]  # live model calls only
 
 [dependency-groups]
 dev = ["pytest>=8"]

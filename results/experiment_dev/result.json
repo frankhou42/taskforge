@@ -1,0 +1,79 @@
+{
+  "seed": 0,
+  "draws": 10000,
+  "tasks": 20,
+  "arms": {
+    "examples_only": {
+      "false_pass": {
+        "count": 48.0,
+        "total": 60,
+        "rate": 0.8
+      },
+      "false_reject": {
+        "count": 2.0,
+        "total": 40,
+        "rate": 0.05
+      }
+    },
+    "hidden_exact": {
+      "false_pass": {
+        "count": 29.0,
+        "total": 60,
+        "rate": 0.48333333333333334
+      },
+      "false_reject": {
+        "count": 6.0,
+        "total": 40,
+        "rate": 0.15
+      }
+    },
+    "hidden_repr": {
+      "false_pass": {
+        "count": 28.0,
+        "total": 60,
+        "rate": 0.4666666666666667
+      },
+      "false_reject": {
+        "count": 7.0,
+        "total": 40,
+        "rate": 0.175
+      }
+    },
+    "hidden_checker": {
+      "false_pass": {
+        "count": 26.0,
+        "total": 60,
+        "rate": 0.43333333333333335
+      },
+      "false_reject": {
+        "count": 1.0,
+        "total": 40,
+        "rate": 0.025
+      }
+    },
+    "checker_random5": {
+      "false_pass": {
+        "count": 17.445,
+        "total": 60,
+        "rate": 0.29075
+      },
+      "false_reject": {
+        "count": 1.0,
+        "total": 40,
+        "rate": 0.025
+      }
+    }
+  },
+  "false_pass_gain": null,
+  "extra_false_rejects": null,
+  "meta": {
+    "split": "dev",
+    "commit": "74d4dec",
+    "python": "3.13.5",
+    "budget": 5,
+    "random_seeds": 200,
+    "repeats": 1,
+    "prompt_version": null,
+    "model_usage": null
+  }
+}

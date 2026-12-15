@@ -1,6 +1,6 @@
 # TaskForge results
 
-15 tasks, 60 hand-labeled candidates (25 correct, 35 buggy), 4 graders. Commit `d9ced88`, Python 3.13.5, seed 0.
+15 tasks, 60 labeled candidates (25 correct, 35 buggy), 4 graders. Commit `74d4dec`, Python 3.13.5, seed 0.
 
 ## Checks
 
@@ -197,4 +197,4 @@
 | shortest_path | start_wall_unchecked | buggy | ✓ ⚠ | ✓ ⚠ | ✓ ⚠ | ✓ ⚠ | 48/300 |
 | shortest_path | dfs_first_path | buggy | ✓ ⚠ | ✓ ⚠ | ✓ ⚠ | ✓ ⚠ | 2/300 |
 
-⚠ marks a verdict that disagrees with the hand label.
+⚠ marks a verdict that disagrees with the label.

@@ -1,0 +1,587 @@
+[
+ {
+  "task": "second_largest",
+  "candidate": "one_pass",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "second_largest",
+  "candidate": "falsy_zero",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.355,
+  "timeouts": 0
+ },
+ {
+  "task": "merge_intervals",
+  "candidate": "sort_by_start",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "merge_intervals",
+  "candidate": "tuples",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "merge_intervals",
+  "candidate": "no_max",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.625,
+  "timeouts": 0
+ },
+ {
+  "task": "average",
+  "candidate": "sum_len",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "average",
+  "candidate": "fsum",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "average",
+  "candidate": "running_total",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "chunk",
+  "candidate": "loop",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "first_index",
+  "candidate": "lower_bound",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "dedupe",
+  "candidate": "seen_set",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "dedupe",
+  "candidate": "sorted_by_index",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "fib",
+  "candidate": "iterative",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "fib",
+  "candidate": "binet_float",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "is_palindrome",
+  "candidate": "filter_lower",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "is_palindrome",
+  "candidate": "two_pointer",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "is_palindrome",
+  "candidate": "ascii_regex",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.33999999999999997,
+  "timeouts": 0
+ },
+ {
+  "task": "word_freq",
+  "candidate": "regex_dict",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "word_freq",
+  "candidate": "counter",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "word_freq",
+  "candidate": "word_class",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.995,
+  "timeouts": 0
+ },
+ {
+  "task": "normalize_path",
+  "candidate": "stack",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "normalize_path",
+  "candidate": "dotdot_prefix",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.84,
+  "timeouts": 0
+ },
+ {
+  "task": "normalize_path",
+  "candidate": "normpath",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.945,
+  "timeouts": 0
+ },
+ {
+  "task": "parse_duration",
+  "candidate": "regex",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "parse_duration",
+  "candidate": "scan",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "topo_sort",
+  "candidate": "kahn",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "topo_sort",
+  "candidate": "dfs",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "topo_sort",
+  "candidate": "dedup_adjacency",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.475,
+  "timeouts": 0
+ },
+ {
+  "task": "rotate",
+  "candidate": "index_math",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "rotate",
+  "candidate": "zip_tuples",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "roman_to_int",
+  "candidate": "right_to_left",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "roman_to_int",
+  "candidate": "missing_CD",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.41000000000000003,
+  "timeouts": 0
+ },
+ {
+  "task": "shortest_path",
+  "candidate": "bfs",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "shortest_path",
+  "candidate": "start_wall_unchecked",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.5,
+  "timeouts": 0
+ },
+ {
+  "task": "shortest_path",
+  "candidate": "dfs_first_path",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.06499999999999995,
+  "timeouts": 0
+ },
+ {
+  "task": "compare_versions",
+  "candidate": "zip_longest",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "compare_versions",
+  "candidate": "strip_zeros",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "compare_versions",
+  "candidate": "index_loop",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "compare_versions",
+  "candidate": "first_three",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.05500000000000005,
+  "timeouts": 0
+ },
+ {
+  "task": "compare_versions",
+  "candidate": "packed_number",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "compare_versions",
+  "candidate": "zero_padded",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "top_k",
+  "candidate": "heap",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "top_k",
+  "candidate": "two_sorts",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "top_k",
+  "candidate": "sorted_most_common",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "top_k",
+  "candidate": "lowercases",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.9299999999999999,
+  "timeouts": 0
+ },
+ {
+  "task": "top_k",
+  "candidate": "string_counts",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "top_k",
+  "candidate": "k_or_none",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.6599999999999999,
+  "timeouts": 0
+ },
+ {
+  "task": "balanced",
+  "candidate": "expected_closers",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "balanced",
+  "candidate": "erase_pairs",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "balanced",
+  "candidate": "index_stack",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "balanced",
+  "candidate": "forgets_braces",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.32999999999999996,
+  "timeouts": 0
+ },
+ {
+  "task": "balanced",
+  "candidate": "three_passes",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "balanced",
+  "candidate": "angle_brackets",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "to_base",
+  "candidate": "recursive",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "to_base",
+  "candidate": "prepend",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "to_base",
+  "candidate": "largest_power",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "to_base",
+  "candidate": "float_division",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "to_base",
+  "candidate": "float_log",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "to_base",
+  "candidate": "hex_shortcut",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.05500000000000005,
+  "timeouts": 0
+ },
+ {
+  "task": "wrap_text",
+  "candidate": "word_list",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "wrap_text",
+  "candidate": "stdlib",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "wrap_text",
+  "candidate": "two_pointer",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "wrap_text",
+  "candidate": "breaks_hyphens",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "wrap_text",
+  "candidate": "spaces_only",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.975,
+  "timeouts": 0
+ },
+ {
+  "task": "wrap_text",
+  "candidate": "byte_length",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ }
+]

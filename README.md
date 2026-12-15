@@ -1,6 +1,6 @@
 # TaskForge
 
-A small benchmark for **graders**, not for solvers. It contains 15 Python coding tasks and 60 candidate answers, each labeled correct or buggy by hand. Four common ways of grading code are run over every candidate, and their verdicts are compared with the labels. The output answers two questions for each grader: which buggy answers did it let through, and which correct answers did it reject?
+A small benchmark for **graders**, not for solvers. It contains 15 Python coding tasks and 60 candidate answers, each individually labeled correct or buggy. Claude, an AI model, wrote the tasks, candidates, labels and code; the automated checks below test the labels, but no person has reviewed them yet. Four common ways of grading code are run over every candidate, and their verdicts are compared with the labels. The output answers two questions for each grader: which buggy answers did it let through, and which correct answers did it reject?
 
 ```
 $ uv run taskforge
@@ -55,20 +55,30 @@ The two mutation bugs (`chunk/destructive`, `rotate/in_place`) show the other si
 
 ## How the labels are checked
 
-"Hand-checked" means three automated guards around the hand-written labels:
+Three automated guards protect the labels:
 
-1. **Task sanity.** Every expected value in every test must pass the task's checker. The reference solution, run in the same sandbox, must pass all four graders. This check caught a mistake of mine: I had written the expected mean of `[0.1, 0.2, 0.3]` as `0.20000000000000004`, but since Python 3.12 `sum()` uses compensated summation and returns `0.19999999999999998`. The repo therefore requires Python ≥ 3.12.
+1. **Task sanity.** Every expected value in every test must pass the task's checker. The reference solution, run in the same sandbox, must pass all four graders. This check caught a wrong expected value: the mean of `[0.1, 0.2, 0.3]` was written as `0.20000000000000004`, but since Python 3.12 `sum()` uses compensated summation and returns `0.19999999999999998`. The repo therefore requires Python ≥ 3.12.
 2. **Label oracle.** Every **buggy** label must come with a *witness* input on which the candidate gives an invalid answer, and the run fails if it doesn't. Every **correct** label must produce valid answers on 300 seeded random inputs. Random testing can't prove an answer correct, but it does catch a mislabel.
 3. **Determinism.** The whole grading pass runs twice, and the run fails if any verdict differs. Candidates run with `PYTHONHASHSEED=0`. Without it, `dedupe/set_order` can come out in a different order on each run, because string hashing is randomized per process.
 
-Each candidate runs in a separate Python process with a per-call `SIGALRM` timeout (1 s for graders, 2 s for the oracle). Exceptions and timeouts both count as failures. The timeout exception derives from `BaseException`, so a candidate's `except Exception` can't swallow it. This process boundary handles crashes and hangs. It is **not** a security sandbox, and it is meant only for these hand-written candidates.
+Each candidate runs in a separate Python process with a per-call `SIGALRM` timeout (1 s for graders, 2 s for the oracle). Exceptions and timeouts both count as failures. The timeout exception derives from `BaseException`, so a candidate's `except Exception` can't swallow it. This process boundary handles crashes and hangs. It is **not** a security sandbox, and it is meant only for the candidates in this repo.
 
 ## Limits
 
-- **The rates are not an estimate of grader error rates in general.** The same person (me) wrote the candidates, the bugs and the hidden tests. With different bugs or more tests the percentages would change. The numbers are useful for comparing graders on the same 60 candidates and for listing the kinds of failure. They don't predict how often the graders are wrong in general.
+- **The rates are not an estimate of grader error rates in general.** The same author (Claude) wrote the candidates, the bugs and the hidden tests. With different bugs or more tests the percentages would change. The numbers are useful for comparing graders on the same 60 candidates and for listing the kinds of failure. They don't predict how often the graders are wrong in general.
 - The sample is small: 35 buggy and 25 correct candidates. A difference of one or two candidates is noise.
 - Some labels depend on how the spec is read. Where it matters, the spec states the rule (tuples allowed, int required, don't mutate the input, `...` is an ordinary name). The note on each candidate explains its label.
 - The checker grader uses the same validity checker as the oracle. Its low false-fail rate is partly by construction. Its false-pass rate is not, because it runs only the hidden tests.
+
+## Next: do model-proposed tests beat random ones?
+
+[DESIGN.md](DESIGN.md) is the protocol for an experiment on a private holdout. It has not been run yet. The harness is here:
+
+```sh
+uv run python -m taskforge.experiment score                              # checker and random arms, no network
+uv run --extra experiment python -m taskforge.experiment propose --max-usd 10   # model arm, costs money
+uv run python -m taskforge.manifest PATH                                 # check a holdout (see HOLDOUT.md)
+```
 
 ## Run it
 

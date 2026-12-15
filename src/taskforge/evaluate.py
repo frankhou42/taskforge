@@ -3,14 +3,14 @@
 1. Task sanity      every test's expected value passes the task checker, and
                     the reference solution (run in the sandbox) passes every
                     test under every grader.
-2. Label oracle     every hand label is checked. Each buggy candidate must
+2. Label oracle     every label is checked. Each buggy candidate must
                     produce an invalid answer on its witness input. Each
                     correct candidate must produce valid answers on
                     ORACLE_SAMPLES random inputs. Random testing can't prove
                     a label correct, but it catches mislabels.
 3. Grading          every grader judges every candidate. The whole grading
                     pass runs twice, and the two sets of verdicts must match.
-4. Scoring          grader verdicts vs hand labels: false passes (buggy
+4. Scoring          grader verdicts vs labels: false passes (buggy
                     accepted) and false fails (correct rejected).
 """
 from __future__ import annotations

@@ -10,7 +10,7 @@ and writes a pickled list of results to stdout, one per call:
 
 Only the standard library is used. This is a
 process boundary for timeouts and crashes, not a security sandbox: it runs
-hand-written candidates, not untrusted code.
+this repo's candidates, not untrusted code.
 """
 import copy
 import io

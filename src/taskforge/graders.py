@@ -1,4 +1,4 @@
-"""Graders under test, and the oracle used to check the hand labels.
+"""Graders under test, and the oracle used to check the labels.
 
 Each grader sees the outputs of one candidate on a test suite and returns
 pass/fail. They differ in which tests they run and how they compare:

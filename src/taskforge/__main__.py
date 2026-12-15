@@ -2,7 +2,7 @@
 
     uv run taskforge [--out results] [--seed 0] [--workers 8]
 
-Exits non-zero if a task fails its sanity checks, a hand label is
+Exits non-zero if a task fails its sanity checks, a label is
 contradicted by the oracle, or verdicts differ between the two grading runs.
 """
 from __future__ import annotations
@@ -53,7 +53,7 @@ def write_markdown(rep: Report, rows: list[dict], path: Path, meta: dict) -> Non
     n_correct = sum(1 for r in rep.oracle_rows if r["label"] == "correct")
     n_buggy = sum(1 for r in rep.oracle_rows if r["label"] == "buggy")
     L.append("# TaskForge results\n")
-    L.append(f"{meta['tasks']} tasks, {n_correct + n_buggy} hand-labeled candidates "
+    L.append(f"{meta['tasks']} tasks, {n_correct + n_buggy} labeled candidates "
              f"({n_correct} correct, {n_buggy} buggy), {len(GRADERS)} graders. "
              f"Commit `{meta['commit']}`, Python {meta['python']}, seed {meta['seed']}.\n")
 
@@ -116,7 +116,7 @@ def write_markdown(rep: Report, rows: list[dict], path: Path, meta: dict) -> Non
         exposed = (f"{o['random_invalid']}/{o['random_total']}"
                    if o["label"] == "buggy" else "")
         L.append(f"| {t} | {c} | {o['label']} | " + " | ".join(marks) + f" | {exposed} |")
-    L.append("\n⚠ marks a verdict that disagrees with the hand label.")
+    L.append("\n⚠ marks a verdict that disagrees with the label.")
     path.write_text("\n".join(L) + "\n")
 
 

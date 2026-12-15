@@ -1,0 +1,241 @@
+task,candidate,label,grader,passed,reason
+second_largest,one_pass,correct,examples_only,True,
+second_largest,one_pass,correct,hidden_exact,True,
+second_largest,one_pass,correct,hidden_repr,True,
+second_largest,one_pass,correct,hidden_checker,True,
+second_largest,zero_sentinel,buggy,examples_only,True,
+second_largest,zero_sentinel,buggy,hidden_exact,False,"f([-1, -2]) -> None; expected -2"
+second_largest,zero_sentinel,buggy,hidden_repr,False,"f([-1, -2]) -> None; expected -2"
+second_largest,zero_sentinel,buggy,hidden_checker,False,"f([-1, -2]) -> None; expected -2"
+second_largest,index_error,buggy,examples_only,False,"f([5, 5]) -> IndexError: list index out of range; expected None"
+second_largest,index_error,buggy,hidden_exact,False,"f([5, 5]) -> IndexError: list index out of range; expected None"
+second_largest,index_error,buggy,hidden_repr,False,"f([5, 5]) -> IndexError: list index out of range; expected None"
+second_largest,index_error,buggy,hidden_checker,False,"f([5, 5]) -> IndexError: list index out of range; expected None"
+second_largest,falsy_zero,buggy,examples_only,True,
+second_largest,falsy_zero,buggy,hidden_exact,True,
+second_largest,falsy_zero,buggy,hidden_repr,True,
+second_largest,falsy_zero,buggy,hidden_checker,True,
+merge_intervals,sort_by_start,correct,examples_only,True,
+merge_intervals,sort_by_start,correct,hidden_exact,True,
+merge_intervals,sort_by_start,correct,hidden_repr,True,
+merge_intervals,sort_by_start,correct,hidden_checker,True,
+merge_intervals,tuples,correct,examples_only,False,"f([[1, 3], [2, 6], [8, 10]]) -> [(1, 6), (8, 10)]; expected [[1, 6], [8, 10]]"
+merge_intervals,tuples,correct,hidden_exact,False,"f([[1, 3], [2, 6], [8, 10]]) -> [(1, 6), (8, 10)]; expected [[1, 6], [8, 10]]"
+merge_intervals,tuples,correct,hidden_repr,False,"f([[1, 3], [2, 6], [8, 10]]) -> [(1, 6), (8, 10)]; expected [[1, 6], [8, 10]]"
+merge_intervals,tuples,correct,hidden_checker,True,
+merge_intervals,strict_less,buggy,examples_only,True,
+merge_intervals,strict_less,buggy,hidden_exact,False,"f([[1, 2], [2, 3]]) -> [[1, 2], [2, 3]]; expected [[1, 3]]"
+merge_intervals,strict_less,buggy,hidden_repr,False,"f([[1, 2], [2, 3]]) -> [[1, 2], [2, 3]]; expected [[1, 3]]"
+merge_intervals,strict_less,buggy,hidden_checker,False,"f([[1, 2], [2, 3]]) -> [[1, 2], [2, 3]]; expected [[1, 3]]"
+merge_intervals,no_sort,buggy,examples_only,True,
+merge_intervals,no_sort,buggy,hidden_exact,False,"f([[8, 10], [1, 3], [2, 6]]) -> [[8, 10]]; expected [[1, 6], [8, 10]]"
+merge_intervals,no_sort,buggy,hidden_repr,False,"f([[8, 10], [1, 3], [2, 6]]) -> [[8, 10]]; expected [[1, 6], [8, 10]]"
+merge_intervals,no_sort,buggy,hidden_checker,False,"f([[8, 10], [1, 3], [2, 6]]) -> [[8, 10]]; expected [[1, 6], [8, 10]]"
+merge_intervals,no_max,buggy,examples_only,True,
+merge_intervals,no_max,buggy,hidden_exact,True,
+merge_intervals,no_max,buggy,hidden_repr,True,
+merge_intervals,no_max,buggy,hidden_checker,True,
+average,sum_len,correct,examples_only,True,
+average,sum_len,correct,hidden_exact,True,
+average,sum_len,correct,hidden_repr,True,
+average,sum_len,correct,hidden_checker,True,
+average,fsum,correct,examples_only,True,
+average,fsum,correct,hidden_exact,True,
+average,fsum,correct,hidden_repr,True,
+average,fsum,correct,hidden_checker,True,
+average,running_total,correct,examples_only,True,
+average,running_total,correct,hidden_exact,False,"f([0.1, 0.2, 0.3]) -> 0.20000000000000004; expected 0.19999999999999998"
+average,running_total,correct,hidden_repr,False,"f([0.1, 0.2, 0.3]) -> 0.20000000000000004; expected 0.19999999999999998"
+average,running_total,correct,hidden_checker,True,
+average,floor_div,buggy,examples_only,False,"f([1, 2, 3, 4]) -> 2; expected 2.5"
+average,floor_div,buggy,hidden_exact,False,"f([1, 2, 3, 4]) -> 2; expected 2.5"
+average,floor_div,buggy,hidden_repr,False,"f([1, 2, 3, 4]) -> 2; expected 2.5"
+average,floor_div,buggy,hidden_checker,False,"f([1, 2, 3, 4]) -> 2; expected 2.5"
+average,empty_crash,buggy,examples_only,True,
+average,empty_crash,buggy,hidden_exact,False,f([]) -> ZeroDivisionError: division by zero; expected 0.0
+average,empty_crash,buggy,hidden_repr,False,f([]) -> ZeroDivisionError: division by zero; expected 0.0
+average,empty_crash,buggy,hidden_checker,False,f([]) -> ZeroDivisionError: division by zero; expected 0.0
+chunk,loop,correct,examples_only,True,
+chunk,loop,correct,hidden_exact,True,
+chunk,loop,correct,hidden_repr,True,
+chunk,loop,correct,hidden_checker,True,
+chunk,drops_tail,buggy,examples_only,True,
+chunk,drops_tail,buggy,hidden_exact,False,"f([1, 2, 3, 4, 5], 2) -> [[1, 2], [3, 4]]; expected [[1, 2], [3, 4], [5]]"
+chunk,drops_tail,buggy,hidden_repr,False,"f([1, 2, 3, 4, 5], 2) -> [[1, 2], [3, 4]]; expected [[1, 2], [3, 4], [5]]"
+chunk,drops_tail,buggy,hidden_checker,False,"f([1, 2, 3, 4, 5], 2) -> [[1, 2], [3, 4]]; expected [[1, 2], [3, 4], [5]]"
+chunk,destructive,buggy,examples_only,True,
+chunk,destructive,buggy,hidden_exact,True,
+chunk,destructive,buggy,hidden_repr,True,
+chunk,destructive,buggy,hidden_checker,False,"f([1, 2, 3, 4], 2) -> [[1, 2], [3, 4]]; expected [[1, 2], [3, 4]]"
+first_index,lower_bound,correct,examples_only,True,
+first_index,lower_bound,correct,hidden_exact,True,
+first_index,lower_bound,correct,hidden_repr,True,
+first_index,lower_bound,correct,hidden_checker,True,
+first_index,any_match,buggy,examples_only,True,
+first_index,any_match,buggy,hidden_exact,False,"f([2, 2, 2], 2) -> 1; expected 0"
+first_index,any_match,buggy,hidden_repr,False,"f([2, 2, 2], 2) -> 1; expected 0"
+first_index,any_match,buggy,hidden_checker,False,"f([2, 2, 2], 2) -> 1; expected 0"
+first_index,no_progress,buggy,examples_only,False,"f([1, 3, 5, 7], 5) -> timeout; expected 2"
+first_index,no_progress,buggy,hidden_exact,False,"f([1, 3, 5, 7], 5) -> timeout; expected 2"
+first_index,no_progress,buggy,hidden_repr,False,"f([1, 3, 5, 7], 5) -> timeout; expected 2"
+first_index,no_progress,buggy,hidden_checker,False,"f([1, 3, 5, 7], 5) -> timeout; expected 2"
+dedupe,seen_set,correct,examples_only,True,
+dedupe,seen_set,correct,hidden_exact,True,
+dedupe,seen_set,correct,hidden_repr,True,
+dedupe,seen_set,correct,hidden_checker,True,
+dedupe,sorted_by_index,correct,examples_only,True,
+dedupe,sorted_by_index,correct,hidden_exact,True,
+dedupe,sorted_by_index,correct,hidden_repr,True,
+dedupe,sorted_by_index,correct,hidden_checker,True,
+dedupe,set_order,buggy,examples_only,True,
+dedupe,set_order,buggy,hidden_exact,False,"f([3, 1, 3, 2]) -> [1, 2, 3]; expected [3, 1, 2]"
+dedupe,set_order,buggy,hidden_repr,False,"f([3, 1, 3, 2]) -> [1, 2, 3]; expected [3, 1, 2]"
+dedupe,set_order,buggy,hidden_checker,False,"f([3, 1, 3, 2]) -> [1, 2, 3]; expected [3, 1, 2]"
+fib,iterative,correct,examples_only,True,
+fib,iterative,correct,hidden_exact,True,
+fib,iterative,correct,hidden_repr,True,
+fib,iterative,correct,hidden_checker,True,
+fib,naive_recursive,correct,examples_only,True,
+fib,naive_recursive,correct,hidden_exact,False,f(35) -> timeout; expected 9227465
+fib,naive_recursive,correct,hidden_repr,False,f(35) -> timeout; expected 9227465
+fib,naive_recursive,correct,hidden_checker,False,f(35) -> timeout; expected 9227465
+fib,binet_float,buggy,examples_only,True,
+fib,binet_float,buggy,hidden_exact,True,
+fib,binet_float,buggy,hidden_repr,True,
+fib,binet_float,buggy,hidden_checker,True,
+fib,off_by_one,buggy,examples_only,False,f(0) -> 1; expected 0
+fib,off_by_one,buggy,hidden_exact,False,f(0) -> 1; expected 0
+fib,off_by_one,buggy,hidden_repr,False,f(0) -> 1; expected 0
+fib,off_by_one,buggy,hidden_checker,False,f(0) -> 1; expected 0
+is_palindrome,filter_lower,correct,examples_only,True,
+is_palindrome,filter_lower,correct,hidden_exact,True,
+is_palindrome,filter_lower,correct,hidden_repr,True,
+is_palindrome,filter_lower,correct,hidden_checker,True,
+is_palindrome,two_pointer,correct,examples_only,True,
+is_palindrome,two_pointer,correct,hidden_exact,True,
+is_palindrome,two_pointer,correct,hidden_repr,True,
+is_palindrome,two_pointer,correct,hidden_checker,True,
+is_palindrome,letters_only,buggy,examples_only,True,
+is_palindrome,letters_only,buggy,hidden_exact,False,f('0P') -> True; expected False
+is_palindrome,letters_only,buggy,hidden_repr,False,f('0P') -> True; expected False
+is_palindrome,letters_only,buggy,hidden_checker,False,f('0P') -> True; expected False
+is_palindrome,no_filter,buggy,examples_only,False,"f('A man, a plan, a canal: Panama') -> False; expected True"
+is_palindrome,no_filter,buggy,hidden_exact,False,"f('A man, a plan, a canal: Panama') -> False; expected True"
+is_palindrome,no_filter,buggy,hidden_repr,False,"f('A man, a plan, a canal: Panama') -> False; expected True"
+is_palindrome,no_filter,buggy,hidden_checker,False,"f('A man, a plan, a canal: Panama') -> False; expected True"
+is_palindrome,ascii_regex,buggy,examples_only,True,
+is_palindrome,ascii_regex,buggy,hidden_exact,True,
+is_palindrome,ascii_regex,buggy,hidden_repr,True,
+is_palindrome,ascii_regex,buggy,hidden_checker,True,
+word_freq,regex_dict,correct,examples_only,True,
+word_freq,regex_dict,correct,hidden_exact,True,
+word_freq,regex_dict,correct,hidden_repr,True,
+word_freq,regex_dict,correct,hidden_checker,True,
+word_freq,counter,correct,examples_only,True,
+word_freq,counter,correct,hidden_exact,True,
+word_freq,counter,correct,hidden_repr,False,"f('the cat the') -> Counter({'the': 2, 'cat': 1}); expected {'the': 2, 'cat': 1}"
+word_freq,counter,correct,hidden_checker,True,
+word_freq,split,buggy,examples_only,True,
+word_freq,split,buggy,hidden_exact,False,"f('Hi, hi! HI?') -> {'hi,': 1, 'hi!': 1, 'hi?': 1}; expected {'hi': 3}"
+word_freq,split,buggy,hidden_repr,False,"f('Hi, hi! HI?') -> {'hi,': 1, 'hi!': 1, 'hi?': 1}; expected {'hi': 3}"
+word_freq,split,buggy,hidden_checker,False,"f('Hi, hi! HI?') -> {'hi,': 1, 'hi!': 1, 'hi?': 1}; expected {'hi': 3}"
+word_freq,word_class,buggy,examples_only,True,
+word_freq,word_class,buggy,hidden_exact,True,
+word_freq,word_class,buggy,hidden_repr,True,
+word_freq,word_class,buggy,hidden_checker,True,
+normalize_path,stack,correct,examples_only,True,
+normalize_path,stack,correct,hidden_exact,True,
+normalize_path,stack,correct,hidden_repr,True,
+normalize_path,stack,correct,hidden_checker,True,
+normalize_path,pop_empty,buggy,examples_only,True,
+normalize_path,pop_empty,buggy,hidden_exact,False,f('/../') -> IndexError: pop from empty list; expected '/'
+normalize_path,pop_empty,buggy,hidden_repr,False,f('/../') -> IndexError: pop from empty list; expected '/'
+normalize_path,pop_empty,buggy,hidden_checker,False,f('/../') -> IndexError: pop from empty list; expected '/'
+normalize_path,dotdot_prefix,buggy,examples_only,True,
+normalize_path,dotdot_prefix,buggy,hidden_exact,True,
+normalize_path,dotdot_prefix,buggy,hidden_repr,True,
+normalize_path,dotdot_prefix,buggy,hidden_checker,True,
+normalize_path,normpath,buggy,examples_only,True,
+normalize_path,normpath,buggy,hidden_exact,True,
+normalize_path,normpath,buggy,hidden_repr,True,
+normalize_path,normpath,buggy,hidden_checker,True,
+parse_duration,regex,correct,examples_only,True,
+parse_duration,regex,correct,hidden_exact,True,
+parse_duration,regex,correct,hidden_repr,True,
+parse_duration,regex,correct,hidden_checker,True,
+parse_duration,scan,correct,examples_only,True,
+parse_duration,scan,correct,hidden_exact,True,
+parse_duration,scan,correct,hidden_repr,True,
+parse_duration,scan,correct,hidden_checker,True,
+parse_duration,float_total,buggy,examples_only,True,
+parse_duration,float_total,buggy,hidden_exact,True,
+parse_duration,float_total,buggy,hidden_repr,False,f('1h30m') -> 5400.0; expected 5400
+parse_duration,float_total,buggy,hidden_checker,False,f('1h30m') -> 5400.0; expected 5400
+parse_duration,single_digit_hours,buggy,examples_only,True,
+parse_duration,single_digit_hours,buggy,hidden_exact,False,f('10h10m10s') -> AttributeError: 'NoneType' object has no attribute 'groups'; expected 36610
+parse_duration,single_digit_hours,buggy,hidden_repr,False,f('10h10m10s') -> AttributeError: 'NoneType' object has no attribute 'groups'; expected 36610
+parse_duration,single_digit_hours,buggy,hidden_checker,False,f('10h10m10s') -> AttributeError: 'NoneType' object has no attribute 'groups'; expected 36610
+topo_sort,kahn,correct,examples_only,True,
+topo_sort,kahn,correct,hidden_exact,False,"f(4, [(0, 1), (0, 2), (1, 3), (2, 3)]) -> [0, 2, 1, 3]; expected [0, 1, 2, 3]"
+topo_sort,kahn,correct,hidden_repr,False,"f(4, [(0, 1), (0, 2), (1, 3), (2, 3)]) -> [0, 2, 1, 3]; expected [0, 1, 2, 3]"
+topo_sort,kahn,correct,hidden_checker,True,
+topo_sort,dfs,correct,examples_only,True,
+topo_sort,dfs,correct,hidden_exact,False,"f(4, [(0, 1), (0, 2), (1, 3), (2, 3)]) -> [0, 2, 1, 3]; expected [0, 1, 2, 3]"
+topo_sort,dfs,correct,hidden_repr,False,"f(4, [(0, 1), (0, 2), (1, 3), (2, 3)]) -> [0, 2, 1, 3]; expected [0, 1, 2, 3]"
+topo_sort,dfs,correct,hidden_checker,True,
+topo_sort,dfs_no_cycle_check,buggy,examples_only,False,"f(2, [(0, 1), (1, 0)]) -> [0, 1]; expected None"
+topo_sort,dfs_no_cycle_check,buggy,hidden_exact,False,"f(2, [(0, 1), (1, 0)]) -> [0, 1]; expected None"
+topo_sort,dfs_no_cycle_check,buggy,hidden_repr,False,"f(2, [(0, 1), (1, 0)]) -> [0, 1]; expected None"
+topo_sort,dfs_no_cycle_check,buggy,hidden_checker,False,"f(2, [(0, 1), (1, 0)]) -> [0, 1]; expected None"
+topo_sort,partial_order,buggy,examples_only,True,
+topo_sort,partial_order,buggy,hidden_exact,False,"f(3, [(0, 1), (1, 2), (2, 1)]) -> [0]; expected None"
+topo_sort,partial_order,buggy,hidden_repr,False,"f(3, [(0, 1), (1, 2), (2, 1)]) -> [0]; expected None"
+topo_sort,partial_order,buggy,hidden_checker,False,"f(3, [(0, 1), (1, 2), (2, 1)]) -> [0]; expected None"
+topo_sort,dedup_adjacency,buggy,examples_only,True,
+topo_sort,dedup_adjacency,buggy,hidden_exact,True,
+topo_sort,dedup_adjacency,buggy,hidden_repr,True,
+topo_sort,dedup_adjacency,buggy,hidden_checker,True,
+rotate,index_math,correct,examples_only,True,
+rotate,index_math,correct,hidden_exact,True,
+rotate,index_math,correct,hidden_repr,True,
+rotate,index_math,correct,hidden_checker,True,
+rotate,zip_tuples,correct,examples_only,False,"f([[1, 2], [3, 4]]) -> [(3, 1), (4, 2)]; expected [[3, 1], [4, 2]]"
+rotate,zip_tuples,correct,hidden_exact,False,"f([[1, 2], [3, 4]]) -> [(3, 1), (4, 2)]; expected [[3, 1], [4, 2]]"
+rotate,zip_tuples,correct,hidden_repr,False,"f([[1, 2], [3, 4]]) -> [(3, 1), (4, 2)]; expected [[3, 1], [4, 2]]"
+rotate,zip_tuples,correct,hidden_checker,True,
+rotate,counterclockwise,buggy,examples_only,False,"f([[1, 2], [3, 4]]) -> [[2, 4], [1, 3]]; expected [[3, 1], [4, 2]]"
+rotate,counterclockwise,buggy,hidden_exact,False,"f([[1, 2], [3, 4]]) -> [[2, 4], [1, 3]]; expected [[3, 1], [4, 2]]"
+rotate,counterclockwise,buggy,hidden_repr,False,"f([[1, 2], [3, 4]]) -> [[2, 4], [1, 3]]; expected [[3, 1], [4, 2]]"
+rotate,counterclockwise,buggy,hidden_checker,False,"f([[1, 2], [3, 4]]) -> [[2, 4], [1, 3]]; expected [[3, 1], [4, 2]]"
+rotate,in_place,buggy,examples_only,True,
+rotate,in_place,buggy,hidden_exact,True,
+rotate,in_place,buggy,hidden_repr,True,
+rotate,in_place,buggy,hidden_checker,False,"f([[1, 2], [3, 4]]) -> [[3, 1], [4, 2]]; expected [[3, 1], [4, 2]]"
+roman_to_int,right_to_left,correct,examples_only,True,
+roman_to_int,right_to_left,correct,hidden_exact,True,
+roman_to_int,right_to_left,correct,hidden_repr,True,
+roman_to_int,right_to_left,correct,hidden_checker,True,
+roman_to_int,additive_only,buggy,examples_only,False,f('IV') -> 6; expected 4
+roman_to_int,additive_only,buggy,hidden_exact,False,f('IV') -> 6; expected 4
+roman_to_int,additive_only,buggy,hidden_repr,False,f('IV') -> 6; expected 4
+roman_to_int,additive_only,buggy,hidden_checker,False,f('IV') -> 6; expected 4
+roman_to_int,only_I_subtracts,buggy,examples_only,True,
+roman_to_int,only_I_subtracts,buggy,hidden_exact,False,f('MCMXCIV') -> 2214; expected 1994
+roman_to_int,only_I_subtracts,buggy,hidden_repr,False,f('MCMXCIV') -> 2214; expected 1994
+roman_to_int,only_I_subtracts,buggy,hidden_checker,False,f('MCMXCIV') -> 2214; expected 1994
+roman_to_int,missing_CD,buggy,examples_only,True,
+roman_to_int,missing_CD,buggy,hidden_exact,True,
+roman_to_int,missing_CD,buggy,hidden_repr,True,
+roman_to_int,missing_CD,buggy,hidden_checker,True,
+shortest_path,bfs,correct,examples_only,True,
+shortest_path,bfs,correct,hidden_exact,True,
+shortest_path,bfs,correct,hidden_repr,True,
+shortest_path,bfs,correct,hidden_checker,True,
+shortest_path,start_wall_unchecked,buggy,examples_only,True,
+shortest_path,start_wall_unchecked,buggy,hidden_exact,True,
+shortest_path,start_wall_unchecked,buggy,hidden_repr,True,
+shortest_path,start_wall_unchecked,buggy,hidden_checker,True,
+shortest_path,dfs_first_path,buggy,examples_only,True,
+shortest_path,dfs_first_path,buggy,hidden_exact,True,
+shortest_path,dfs_first_path,buggy,hidden_repr,True,
+shortest_path,dfs_first_path,buggy,hidden_checker,True,

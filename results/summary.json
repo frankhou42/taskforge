@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "commit": "d4dd97b",
+    "python": "3.13.5",
+    "platform": "Darwin arm64",
+    "seed": 0,
+    "grader_timeout_s": 1.0,
+    "oracle_timeout_s": 2.0,
+    "oracle_samples": 300,
+    "tasks": 15,
+    "elapsed_s": 16.5
+  },
+  "graders": [
+    {
+      "grader": "examples_only",
+      "description": "spec examples, ==",
+      "false_pass": 27,
+      "buggy": 35,
+      "false_fail": 2,
+      "correct": 25,
+      "agree": 31,
+      "total": 60
+    },
+    {
+      "grader": "hidden_exact",
+      "description": "examples + hidden tests, ==",
+      "false_pass": 14,
+      "buggy": 35,
+      "false_fail": 6,
+      "correct": 25,
+      "agree": 40,
+      "total": 60
+    },
+    {
+      "grader": "hidden_repr",
+      "description": "examples + hidden tests, repr() string match",
+      "false_pass": 13,
+      "buggy": 35,
+      "false_fail": 7,
+      "correct": 25,
+      "agree": 40,
+      "total": 60
+    },
+    {
+      "grader": "hidden_checker",
+      "description": "examples + hidden tests, validity checker",
+      "false_pass": 11,
+      "buggy": 35,
+      "false_fail": 1,
+      "correct": 25,
+      "agree": 48,
+      "total": 60
+    }
+  ],
+  "sanity_errors": [],
+  "label_errors": [],
+  "deterministic": true
+}

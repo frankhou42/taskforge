@@ -19,7 +19,7 @@ Test = tuple[tuple, Any]
 @dataclass(frozen=True)
 class Candidate:
     id: str
-    label: str  # "correct" or "buggy": the hand-assigned ground truth
+    label: str  # "correct" or "buggy": the assigned ground truth
     code: str
     note: str  # why it is correct, or what the bug is
     witness: tuple | None = None  # buggy only: args that expose the bug
@@ -43,6 +43,7 @@ class Task:
     gen: Callable[[random.Random], tuple]  # random valid input, for the oracle
     candidates: list[Candidate]
     forbid_mutation: bool = False  # spec says "do not modify the input"
+    accepts: Callable[..., bool] | None = None  # do args meet the spec's preconditions?
     ref_fn: Callable = field(init=False, repr=False)
 
     def __post_init__(self):

@@ -1,6 +1,6 @@
 # TaskForge results
 
-15 tasks, 60 hand-labeled candidates (25 correct, 35 buggy), 4 graders. Commit `d4dd97b`, Python 3.13.5, seed 0.
+15 tasks, 60 hand-labeled candidates (25 correct, 35 buggy), 4 graders. Commit `d9ced88`, Python 3.13.5, seed 0.
 
 ## Checks
 

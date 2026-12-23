@@ -1,6 +1,6 @@
 # TaskForge results
 
-15 tasks, 60 labeled candidates (25 correct, 35 buggy), 4 graders. Commit `9ba92c5`, Python 3.13.5, seed 0.
+15 tasks, 60 labeled candidates (25 correct, 35 buggy), 4 graders. Commit `d8ef96c`, Python 3.13.5, seed 0.
 
 ## Checks
 

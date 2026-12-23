@@ -17,7 +17,7 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict
 from pathlib import Path
 
-from . import manifest, propose, stats
+from . import families, manifest, propose, stats
 from .core import Candidate, Task
 from .evaluate import grade_all
 from .extra import BUDGET, RANDOM_SEEDS, parse_args, random_draws, score_draws
@@ -167,7 +167,7 @@ def main(argv: list[str] | None = None) -> int:
     (out / "draws.json").write_text(json.dumps(log, indent=1) + "\n")
     (out / "result.json").write_text(json.dumps(result, indent=2) + "\n")
     md = stats.render_markdown(result, f"Experiment: {split} tasks",
-                               evidence=split == "holdout")
+                               evidence=split == "holdout") + families.render(tasks, rows)
     (out / "report.md").write_text(md)
     print(md)
     return 0

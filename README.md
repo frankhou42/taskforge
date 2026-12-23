@@ -31,9 +31,22 @@ Full per-candidate verdicts, with the first failing test for each rejection, are
 - *Several answers are valid, and the grader expects one.* Both topological sorts (`topo_sort/kahn`, `topo_sort/dfs`) output `[0, 2, 1, 3]`. That order is valid, but the expected value is `[0, 1, 2, 3]`.
 - *The representation differs.* Some answers return tuples where the expected value holds lists (`merge_intervals/tuples`, `rotate/zip_tuples`), and the spec allows either.
 - *Floats differ in the last bit.* `average/running_total` returns `0.20000000000000004` where the reference returns `0.19999999999999998`. Both are within 1e-16 of the true mean.
-- *A timeout.* `fib/naive_recursive` is exponential but correct, and the spec sets no time limit. Even the best grader rejects it, so the problem lies in the spec, not the comparison.
+- *A timeout.* `fib/naive_recursive` is exponential but correct, and the spec sets no time limit. Even the best grader rejects it, so the problem lies in the spec, not the comparison (next section).
 
 A `repr` judge adds one more false fail: a `Counter` compares equal to the expected `dict` but prints differently.
+
+**A timeout isn't a wrong answer, and one sentence in the spec decides what it means.** The report files each rejection under the strongest evidence the grader saw:
+
+| Grader | Wrong answer | Crash | Timeout only | Valid answer, rejected for its form |
+|---|---:|---:|---:|---:|
+| `examples_only` | 6 + 0 | 1 + 0 | 1 + 0 | 0 + 2 |
+| `hidden_exact` | 16 + 0 | 4 + 0 | 1 + 1 | 0 + 5 |
+| `hidden_repr` | 17 + 0 | 4 + 0 | 1 + 1 | 0 + 6 |
+| `hidden_checker` | 19 + 0 | 4 + 0 | 1 + 1 | 0 + 0 |
+
+*(buggy + correct submissions)*
+
+Two submissions are rejected by timeout only. `first_index/no_progress` is stuck in an infinite loop. `fib/naive_recursive` is right but slow. The grader sees the same thing both times. To show what the spec changes, `fib_timed` is the same task plus "*Each call must return within 1 second for every n up to 90.*" The code is identical, but its label flips from correct to buggy, and the same rejection goes from a false fail to a correct verdict. It is reported separately and not counted in the rates.
 
 **`==` lets through one bug that a string judge catches.** `parse_duration/float_total` returns `5400.0` where the spec requires an int. `5400.0 == 5400` is true in Python, so both `==` graders pass it. `hidden_repr` and the checker reject it.
 
@@ -72,13 +85,30 @@ Each candidate runs in a separate Python process with a per-call `SIGALRM` timeo
 
 ## Next: do model-proposed tests beat random ones?
 
-[DESIGN.md](DESIGN.md) is the protocol for an experiment on a private holdout. It has not been run yet. The harness is here:
+[DESIGN.md](DESIGN.md) is the protocol for an experiment on a private holdout. It has not been run yet. It needs tasks written by people outside this project ([HOLDOUT.md](HOLDOUT.md)), a person to review the labels, and paid model calls.
+
+The random arm has been run on the 20 development tasks. They were used to build the method, so this is a guide to what to look for, not a result. Bugs caught, by kind of mistake:
+
+| Kind | Bugs | Checker | Checker + 5 random inputs |
+|---|---:|---:|---:|
+| boundary | 12 | 9 | 10.5 |
+| ordering | 5 | 5 | 5 |
+| partial (handles only some allowed inputs) | 22 | 8 | 13.9 |
+| numeric | 9 | 3 | **3** |
+| mutation | 2 | 2 | 2 |
+| algorithm | 10 | 7 | 8.2 |
+
+Random inputs help most with partial implementations and not at all with numeric bugs, which need one particular value: `fib(71)`, a version component of 1000 or more, `243` in base 3. A model that reads the code has the most room to help there. All the misses, each with an input that exposes it, are in [`results/experiment_dev/report.md`](results/experiment_dev/report.md). Claude assigned the kinds, and nobody has reviewed them.
 
 ```sh
 uv run python -m taskforge.experiment score                              # checker and random arms, no network
 uv run --extra experiment python -m taskforge.experiment propose --max-usd 10   # model arm, costs money
 uv run python -m taskforge.manifest PATH                                 # check a holdout (see HOLDOUT.md)
+uv run python -m taskforge.review make --out ../label-review             # 24 specs and submissions, no labels
+uv run python -m taskforge.review score ../label-review/answers.csv      # compare a person's answers with the labels
 ```
+
+`review` is for the second person. The sheet leaves out submission names, notes and labels. The score lists every disagreement and every spec the reviewer found unclear, and runs the failing inputs they give.
 
 ## Run it
 
@@ -98,7 +128,9 @@ src/taskforge/_child.py       sandbox child: per-call timeout, captures mutation
 src/taskforge/graders.py      the four graders + validity function
 src/taskforge/evaluate.py     sanity checks, label oracle, double grading run
 src/taskforge/__main__.py     CLI and report writer
-src/taskforge/tasks/*.py      the 15 tasks with their candidates, notes, witnesses
+src/taskforge/families.py     kinds of mistakes, and catch rates per kind
+src/taskforge/review.py       blind label review by a second person
+src/taskforge/tasks/*.py      the 15 tasks, 5 development tasks and the timed Fibonacci variant, with their candidates, notes, witnesses
 tests/test_harness.py         tests for the harness itself
 ```
 

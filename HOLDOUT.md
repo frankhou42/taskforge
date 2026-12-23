@@ -21,7 +21,7 @@ A finished set has **20 small Python tasks**, each with 3 correct and 5 buggy su
 1. Write the spec, a reference solution, `check` (is this answer valid?), `accepts` (is this input legal?) and `gen` (a random legal input).
 2. Write the visible examples and hidden tests. **Then freeze them.** Don't change them after you start on submissions.
 3. Write 3 correct submissions that differ from each other.
-4. Write 5 buggy ones with mistakes a person might really make: edge cases, ordering or ties, partial solutions, or invalid input where the spec says what to do with it. Give each a `witness`, an input where it goes wrong.
+4. Write 5 buggy ones with mistakes a person might really make: edge cases, ordering or ties, partial solutions, or invalid input where the spec says what to do with it. Give each a `witness`, an input where it goes wrong, and if you like a `family`, one word for the kind of mistake (`boundary`, `ordering`, `partial`, `numeric`, `mutation`, `algorithm`).
 5. Exactly 3 of the 5 must slip past your hidden tests, and 2 must be caught. If the split is off, write different bugs. Don't edit the tests.
 6. Read every label against the spec once more.
 

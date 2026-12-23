@@ -130,7 +130,7 @@ src/taskforge/evaluate.py     sanity checks, label oracle, double grading run
 src/taskforge/__main__.py     CLI and report writer
 src/taskforge/families.py     kinds of mistakes, and catch rates per kind
 src/taskforge/review.py       blind label review by a second person
-src/taskforge/tasks/*.py      the 15 tasks, 5 development tasks and the timed Fibonacci variant, with their candidates, notes, witnesses
+src/taskforge/tasks/*.py      the 15 tasks, 5 development tasks and the timed Fibonacci variant, with candidates, notes, witnesses
 tests/test_harness.py         tests for the harness itself
 ```
 

@@ -19,8 +19,10 @@ from pathlib import Path
 
 from .evaluate import (GRADER_TIMEOUT, ORACLE_SAMPLES, ORACLE_TIMEOUT, Report,
                        evaluate)
-from .graders import GRADERS
+from .graders import GRADERS, KINDS
 from .tasks import ALL_TASKS
+from .tasks.lists import FIB
+from .tasks.variants import FIB_TIMED
 
 
 def _git_commit() -> str:
@@ -48,7 +50,53 @@ def summarize(rep: Report) -> list[dict]:
     return rows
 
 
-def write_markdown(rep: Report, rows: list[dict], path: Path, meta: dict) -> None:
+def rejection_table(rep: Report) -> list[str]:
+    """How many submissions each grader rejected, by the strongest evidence."""
+    lines = ["## Why submissions were rejected\n",
+             "Each rejection is filed under the strongest evidence among the failed tests. "
+             "*Timeout only* means the grader never saw a wrong output: the code may be stuck, "
+             "or right but slow. *Valid answer* means the validity checker accepts every output "
+             "the grader rejected. Cells are buggy + correct submissions.\n",
+             "| Grader | " + " | ".join(k.capitalize() for k in KINDS) + " |",
+             "|---|" + "---:|" * len(KINDS)]
+    for g in GRADERS:
+        cells = []
+        for k in KINDS:
+            hit = [v.label for v in rep.verdicts if v.grader == g.name and v.kind == k]
+            cells.append(f"{hit.count('buggy')} + {hit.count('correct')}")
+        lines.append(f"| `{g.name}` | " + " | ".join(cells) + " |")
+    slow = sorted({f"`{v.task}/{v.candidate}` ({v.label})" for v in rep.verdicts
+                   if v.kind == "timeout only"})
+    lines.append(f"\nRejected by timeout only: {', '.join(slow) or 'none'}. "
+                 "None of the 15 specs states a time limit.\n")
+    return lines
+
+
+def spec_pair_table(pair: Report) -> list[str]:
+    """The same slow code under a spec without and with a time limit."""
+    lines = ["## The same code under two specs\n",
+             "`fib/naive_recursive` returns right values in exponential time. The published spec "
+             "sets no time limit. `fib_timed` adds one sentence: "
+             f"*{FIB_TIMED.spec.removeprefix(FIB.spec).strip()}* Not counted in the rates above.\n",
+             "| Spec | Label | " + " | ".join(f"`{g.name}`" for g in GRADERS) + " |",
+             "|---|---|" + "---|" * len(GRADERS)]
+    for task in (FIB, FIB_TIMED):
+        vs = {v.grader: v for v in pair.verdicts
+              if v.task == task.id and v.candidate == "naive_recursive"}
+        cells = []
+        for g in GRADERS:
+            v = vs[g.name]
+            right = v.passed == (v.label == "correct")
+            cells.append(("accepts" if v.passed else f"rejects ({v.kind})")
+                         + ("" if right else " ⚠"))
+        lines.append(f"| {task.id} | {next(iter(vs.values())).label} | " + " | ".join(cells) + " |")
+    lines.append("\nThe three hidden-test graders behave the same way both times. Whether they "
+                 "are right depends on one sentence in the spec.\n")
+    return lines
+
+
+def write_markdown(rep: Report, rows: list[dict], path: Path, meta: dict,
+                   pair: Report) -> None:
     L = []
     n_correct = sum(1 for r in rep.oracle_rows if r["label"] == "correct")
     n_buggy = sum(1 for r in rep.oracle_rows if r["label"] == "buggy")
@@ -78,6 +126,8 @@ def write_markdown(rep: Report, rows: list[dict], path: Path, meta: dict) -> Non
                  f"{r['false_fail']}/{r['correct']} ({r['false_fail'] / r['correct']:.0%}) | "
                  f"{r['agree']}/{r['total']} |")
     L.append("")
+
+    L += rejection_table(rep) + spec_pair_table(pair)
 
     by_grader = defaultdict(list)
     for v in rep.verdicts:
@@ -132,6 +182,7 @@ def main(argv: list[str] | None = None) -> int:
 
     t0 = time.time()
     rep = evaluate(ALL_TASKS, workers=args.workers, seed=args.seed)
+    pair = evaluate([FIB, FIB_TIMED], workers=args.workers, seed=args.seed)
     elapsed = time.time() - t0
     rows = summarize(rep)
 
@@ -146,9 +197,9 @@ def main(argv: list[str] | None = None) -> int:
     }
     with open(out / "verdicts.csv", "w", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["task", "candidate", "label", "grader", "passed", "reason"])
-        for v in rep.verdicts:
-            w.writerow([v.task, v.candidate, v.label, v.grader, v.passed, v.reason])
+        w.writerow(["task", "candidate", "label", "grader", "passed", "kind", "reason"])
+        for v in rep.verdicts + [v for v in pair.verdicts if v.task == FIB_TIMED.id]:
+            w.writerow([v.task, v.candidate, v.label, v.grader, v.passed, v.kind, v.reason])
     with open(out / "oracle.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["task", "candidate", "label", "random_invalid",
                                           "random_total", "witness_exposes_bug"])
@@ -158,13 +209,14 @@ def main(argv: list[str] | None = None) -> int:
         {"meta": meta, "graders": rows, "sanity_errors": rep.sanity_errors,
          "label_errors": rep.label_errors, "deterministic": rep.deterministic},
         indent=2) + "\n")
-    write_markdown(rep, rows, out / "report.md", meta)
+    write_markdown(rep, rows, out / "report.md", meta, pair)
 
     print(f"{'grader':16s} {'false passes':>14s} {'false fails':>13s}")
     for r in rows:
         print(f"{r['grader']:16s} {r['false_pass']:>6d}/{r['buggy']:<7d} "
               f"{r['false_fail']:>5d}/{r['correct']:<7d}")
-    problems = rep.sanity_errors + rep.label_errors + rep.nondeterministic
+    problems = [p for r in (rep, pair)
+                for p in r.sanity_errors + r.label_errors + r.nondeterministic]
     for p in problems:
         print("PROBLEM:", p, file=sys.stderr)
     print(f"\nsanity={'ok' if not rep.sanity_errors else 'FAIL'} "

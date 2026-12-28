@@ -65,13 +65,38 @@ GRADERS = [
 ]
 
 
-def grade(grader: Grader, task: Task, results: list[Result]) -> tuple[bool, str]:
-    """`results` is aligned with task.suite. Returns (passed, first failure)."""
+def failures(grader: Grader, task: Task, results: list[Result]) -> list[tuple[Test, Result]]:
+    """The tests the grader fails. `results` is aligned with task.suite."""
     tests = task.suite if grader.uses_hidden else task.visible
-    for test, r in zip(tests, results):
-        if not grader.passes(task, test, r):
-            return False, _describe(test, r)
-    return True, ""
+    return [(t, r) for t, r in zip(tests, results) if not grader.passes(task, t, r)]
+
+
+def grade(grader: Grader, task: Task, results: list[Result]) -> tuple[bool, str]:
+    """Returns (passed, first failure)."""
+    failed = failures(grader, task, results)
+    return (False, _describe(*failed[0])) if failed else (True, "")
+
+
+# Why a submission was rejected, strongest evidence first.
+KINDS = ("wrong answer", "crash", "timeout only", "valid answer")
+
+
+def rejection_kind(grader: Grader, task: Task, results: list[Result]) -> str:
+    """The strongest evidence against the submission among the tests it failed.
+
+    "timeout only" means no wrong output was seen: the code may be right but
+    slow, or stuck. "valid answer" means the validity checker accepts every
+    output that the grader rejected. Returns "" if the grader passed it.
+    """
+    seen = set()
+    for test, r in failures(grader, task, results):
+        if r.status == "timeout":
+            seen.add("timeout only")
+        elif r.status == "error":
+            seen.add("crash")
+        else:
+            seen.add("valid answer" if valid(task, test[0], r) else "wrong answer")
+    return next((k for k in KINDS if k in seen), "")
 
 
 def _describe(test: Test, r: Result) -> str:

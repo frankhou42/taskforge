@@ -1,6 +1,6 @@
 # TaskForge results
 
-15 tasks, 60 labeled candidates (25 correct, 35 buggy), 4 graders. Commit `74d4dec`, Python 3.13.5, seed 0.
+15 tasks, 60 labeled candidates (25 correct, 35 buggy), 4 graders. Commit `d8ef96c`, Python 3.13.5, seed 0.
 
 ## Checks
 
@@ -16,6 +16,30 @@
 | `hidden_exact` | examples + hidden tests, == | 14/35 (40%) | 6/25 (24%) | 40/60 |
 | `hidden_repr` | examples + hidden tests, repr() string match | 13/35 (37%) | 7/25 (28%) | 40/60 |
 | `hidden_checker` | examples + hidden tests, validity checker | 11/35 (31%) | 1/25 (4%) | 48/60 |
+
+## Why submissions were rejected
+
+Each rejection is filed under the strongest evidence among the failed tests. *Timeout only* means the grader never saw a wrong output: the code may be stuck, or right but slow. *Valid answer* means the validity checker accepts every output the grader rejected. Cells are buggy + correct submissions.
+
+| Grader | Wrong answer | Crash | Timeout only | Valid answer |
+|---|---:|---:|---:|---:|
+| `examples_only` | 6 + 0 | 1 + 0 | 1 + 0 | 0 + 2 |
+| `hidden_exact` | 16 + 0 | 4 + 0 | 1 + 1 | 0 + 5 |
+| `hidden_repr` | 17 + 0 | 4 + 0 | 1 + 1 | 0 + 6 |
+| `hidden_checker` | 19 + 0 | 4 + 0 | 1 + 1 | 0 + 0 |
+
+Rejected by timeout only: `fib/naive_recursive` (correct), `first_index/no_progress` (buggy). None of the 15 specs states a time limit.
+
+## The same code under two specs
+
+`fib/naive_recursive` returns right values in exponential time. The published spec sets no time limit. `fib_timed` adds one sentence: *Each call must return within 1 second for every n up to 90.* Not counted in the rates above.
+
+| Spec | Label | `examples_only` | `hidden_exact` | `hidden_repr` | `hidden_checker` |
+|---|---|---|---|---|---|
+| fib | correct | accepts | rejects (timeout only) ⚠ | rejects (timeout only) ⚠ | rejects (timeout only) ⚠ |
+| fib_timed | buggy | accepts ⚠ | rejects (timeout only) | rejects (timeout only) | rejects (timeout only) |
+
+The three hidden-test graders behave the same way both times. Whether they are right depends on one sentence in the spec.
 
 ### `examples_only`
 

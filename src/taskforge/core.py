@@ -23,6 +23,7 @@ class Candidate:
     code: str
     note: str  # why it is correct, or what the bug is
     witness: tuple | None = None  # buggy only: args that expose the bug
+    family: str | None = None  # buggy only, optional: what kind of mistake it is
 
     def __post_init__(self):
         assert self.label in ("correct", "buggy"), self.label
@@ -44,6 +45,7 @@ class Task:
     candidates: list[Candidate]
     forbid_mutation: bool = False  # spec says "do not modify the input"
     accepts: Callable[..., bool] | None = None  # do args meet the spec's preconditions?
+    time_limit: float | None = None  # seconds per call, only if the spec states a limit
     ref_fn: Callable = field(init=False, repr=False)
 
     def __post_init__(self):

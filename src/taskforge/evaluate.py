@@ -20,10 +20,10 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 
 from .core import Candidate, Result, Task, run
-from .graders import GRADERS, grade, valid
+from .graders import GRADERS, grade, rejection_kind, valid
 
 GRADER_TIMEOUT = 1.0  # seconds per call, as a grader would enforce
-ORACLE_TIMEOUT = 2.0  # generous: the oracle judges answers, not speed
+ORACLE_TIMEOUT = 2.0  # generous: unless the spec states a limit, speed isn't judged
 ORACLE_MAX_TIMEOUTS = 3  # a hanging candidate is cut off after this many
 ORACLE_SAMPLES = 300
 
@@ -37,6 +37,7 @@ class Verdict:
     passed: bool
     reason: str  # first failing test, if any
     note: str
+    kind: str = ""  # why it was rejected, see graders.KINDS
 
 
 @dataclass
@@ -75,7 +76,8 @@ def oracle(task: Task, cand: Candidate, seed: int = 0) -> tuple[dict, str | None
     rng = random.Random(f"{seed}:{task.id}")
     inputs = [task.gen(rng) for _ in range(ORACLE_SAMPLES)]
     calls = inputs + ([cand.witness] if cand.witness is not None else [])
-    results = run(cand.code, task.entry, calls, ORACLE_TIMEOUT, ORACLE_MAX_TIMEOUTS)
+    results = run(cand.code, task.entry, calls, task.time_limit or ORACLE_TIMEOUT,
+                  ORACLE_MAX_TIMEOUTS)
     invalid = [args for args, r in zip(inputs, results) if not valid(task, args, r)]
     row = {"task": task.id, "candidate": cand.id, "label": cand.label,
            "random_invalid": len(invalid), "random_total": len(inputs)}
@@ -102,7 +104,7 @@ def grade_all(tasks: list[Task], pool: ThreadPoolExecutor) -> list[Verdict]:
         for g in GRADERS:
             passed, why = grade(g, task, results)
             verdicts.append(Verdict(task.id, cand.id, cand.label, g.name, passed, why,
-                                    cand.note))
+                                    cand.note, rejection_kind(g, task, results)))
     return verdicts
 
 

@@ -15,11 +15,14 @@ Every arm grades the same submissions.
 | `examples_only`, `hidden_exact`, `hidden_repr` | existing graders, reported for context |
 | `hidden_checker` | existing best grader, first comparator |
 | `checker_random5` | checker, then 5 inputs from the task's random generator. **Primary comparator** |
+| `checker_edge5` | checker, then up to 5 simple edge cases made from the first visible example: empty, one item, duplicates, zero, negative, very large. **Secondary comparator** |
 | `checker_model5` | checker, then up to 5 inputs proposed by a pinned model. **Treatment** |
 
-Both extended arms use the same rule: reject if the checker rejects, or if the submission gives an invalid answer on any extra input. The task's validity checker decides what is invalid. The model only proposes inputs and never sees or gives a verdict.
+All extended arms use the same rule: reject if the checker rejects, or if the submission gives an invalid answer on any extra input. The task's validity checker decides what is invalid. The model only proposes inputs and never sees or gives a verdict.
 
 The model sees the spec, the visible examples and the submission's code. The random generator sees none of these, though its author knew the task. So a win means "a model that reads the code beats a hand-written generator", not "models pick better inputs in general".
+
+The edge-case arm asks whether a fixed list of obvious inputs would do as well as the model. It sees no submission, and inputs the spec doesn't allow are skipped. The comparison with it is reported with its interval, but it never decides the outcome. Claude wrote its rules before seeing any score for it.
 
 ## What the public tasks already show
 
@@ -40,11 +43,11 @@ Two consequences for the design:
 ## Data
 
 - **Development: 20 tasks.** The 15 public tasks plus 5 new ones. The public tasks and submissions were written with an AI model (Claude) and are public, so they are never used as evidence.
-- **Holdout: 20 private tasks**, each with 3 correct and 5 buggy submissions (60 correct, 100 buggy), covering edge cases, ordering and ties, invalid-input behavior where the spec defines it, and partial implementations.
-- **Bug quota.** Of each task's 5 buggy submissions, 3 must pass `hidden_checker` and 2 must fail it. Both extended arms contain the checker, so the quota favors neither, and it raises the expected baseline to about 29% false passes. Nobody may select bugs by whether random or model inputs catch them.
+- **Holdout: 20 private tasks**, each with 3 correct and 5 buggy submissions (60 correct, 100 buggy), covering edge cases, ordering and ties, invalid-input behavior where the spec defines it, and partial implementations. An LLM writes them, not a person (next section).
+- **Bug quota.** Of each task's 5 buggy submissions, 3 must pass `hidden_checker` and 2 must fail it. All extended arms contain the checker, so the quota favors none of them, and it raises the expected baseline to about 29% false passes. Nobody may select bugs by whether random or model inputs catch them.
 - **The cost of the quota:** overall false-pass rates on the holdout are set partly by design. Only differences between arms are findings.
 
-Order of work for the holdout, done by a peer:
+Order of work for the holdout, done by its writer:
 
 1. Write specs, reference solutions, validity checkers, input validators and generators.
 2. Freeze the hidden tests. If one later proves wrong, fix it, discard that task's submissions and write new ones.
@@ -52,11 +55,24 @@ Order of work for the holdout, done by a peer:
 4. Keep task families and near-duplicates of development tasks out.
 5. Check labels against the spec, then hash the manifest.
 
-The check can't prove that the tests were frozen first or that no AI was used. Both rest on the peer's word.
+The check can't prove that the tests were frozen first. That rests on the writer's instructions and log.
+
+### LLMs as writer and reviewer
+
+The first draft of this design asked a person to write the holdout and a person to review the development labels. The project's owner chose to use LLMs for both, before the model arm had run on anything.
+
+- **Holdout writer:** OpenAI's Codex CLI, because the model being tested is a Claude model. A Claude agent starts the runs and passes on errors from the check, but writes no task. The session that develops the method gets only the hash and counts.
+- **Label reviewers:** Codex and a separate Claude agent, each working alone from the blind sheet.
+
+This is weaker than using people, and every report of the result has to say so:
+
+- The bugs are what an LLM thinks people get wrong, not mistakes people made. Another LLM may find them easier to spot than real ones, which would favor the model arm.
+- The holdout is private, but its writer may have drawn on the same public code that the tested model was trained on.
+- Two LLMs agreeing on a label is not a person confirming it.
 
 The holdout stays out of this repo and out of any AI session used for development until scoring.
 
-## Input rules, identical for both extended arms
+## Input rules, identical for all extended arms
 
 - Budget: 5 inputs per submission. Duplicates and invalid inputs use up budget and are not replaced. Only the first 5 proposals count.
 - Each task has an `accepts` validator that encodes the spec's preconditions and a size limit. Without it, an input such as `fib(-1)` would reject correct code. It also excludes inputs where the spec is ambiguous, such as characters whose lowercase form is longer than the original in `is_palindrome`.
@@ -68,6 +84,7 @@ The holdout stays out of this repo and out of any AI session used for developmen
 ## Repeats
 
 - **Random arm:** averaged over 200 seeds, so one lucky or unlucky draw can't decide the result.
+- **Edge-case arm:** one fixed set per task, so nothing to repeat.
 - **Model arm:** 3 independent proposal sets per submission. Only submissions that pass the checker need calls, because the others are already rejected: up to 360 calls on the holdout (60 correct and 60 buggy, 3 times each). Counts are reported for each repeat as well as the mean.
 
 ## Choices made on development data only
@@ -79,7 +96,7 @@ The model is `claude-opus-5-5` at `medium` effort. If it refuses, no other model
 ## Analysis
 
 - Primary outcome: false-pass rate of `checker_random5` minus `checker_model5`.
-- Secondary outcome: false-reject rate of `checker_model5` minus each comparator.
+- Secondary outcomes: false-reject rate of `checker_model5` minus `hidden_checker` and minus `checker_random5`, and false-pass rate of `checker_edge5` minus `checker_model5`.
 - 95% percentile intervals from resampling whole tasks (10,000 draws, seed 0), carrying all submissions and repeats of a task together. The sample size is 20 tasks, not 160 submissions.
 - If no task shows an extra false reject, the bootstrap interval collapses to [0, 0], which overstates certainty. In that case also report the exact one-sided 95% bound on the share of tasks affected: 13.9% for 0 of 20.
 
@@ -127,6 +144,6 @@ This experiment is a small, controlled comparison: the same submissions and budg
 
 ## Before freezing
 
-1. A person who hasn't worked on this project writes the holdout, following [HOLDOUT.md](HOLDOUT.md), and sends its hash.
+1. The holdout is written as described above, and its hash is recorded here.
 2. The model arm is run on the development tasks and the prompt is chosen.
-3. Someone other than Claude reviews the development labels.
+3. The two blind label reviews are scored, and every disagreement is settled in writing.

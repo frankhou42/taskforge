@@ -1,6 +1,6 @@
 # Experiment design: model-proposed vs. random test inputs
 
-**Status: DRAFT, not frozen.** What's left before freezing is listed at the end. Freezing means changing this line to FROZEN and committing this file with the holdout hash in it, before any holdout submission is scored. The scoring command refuses to open the holdout until that is done.
+**Status: FROZEN on January 1, 2027**, before any holdout submission was scored. The holdout's hash is under [Data](#data). Later changes go in a dated "Deviations" section.
 
 ## Question
 
@@ -99,6 +99,8 @@ The holdout stays out of this repo and out of any AI session used for developmen
 
 One repeat per submission is run on development data. At most 3 prompt versions are tried. The one with the fewest development false passes wins, provided its false-reject rate is no more than 5 points above the checker's. The prompt, model ID and parameters are then frozen.
 
+**Chosen: prompt `v1`, the only one tried.** On the development tasks the model arm caught all 26 bugs that the checker misses, in 65 calls without an error, and rejected no extra correct submission. No other version could do better there. This says little about the holdout: Claude wrote the development bugs, and the model is a Claude model.
+
 The model is `claude-opus-5-5` at `medium` effort. If it refuses, no other model steps in, because that would no longer test the pinned model. The submission simply gets no extra inputs. Spending is capped in code, at $10 by default.
 
 Calls go through the Claude Code CLI, signed in with the owner's Claude plan, because there is no API account to bill. Each call starts in an empty folder with this project's system prompt and without tools, settings, memory or earlier messages. Claude Code still adds some text of its own, so the results are for this model through Claude Code. Costs are reported at API list prices. If the plan's limit is reached, the run stops and continues later with the calls that are missing.
@@ -152,8 +154,8 @@ This experiment is a small, controlled comparison: the same submissions and budg
 - A two-page note: the tradeoff, three concrete failures, limits and the next experiment.
 - A peer reproduces the main table from a clean checkout.
 
-## Before freezing
+## Done before freezing
 
 1. Done: the holdout is written and its hash is recorded above.
-2. **Open:** the model arm is run on the development tasks and the prompt is chosen.
+2. Done: the model arm ran once on the development tasks, and prompt `v1` is chosen.
 3. Done: the two blind label reviews are scored, and every disagreement has a [written ruling](results/label_review/README.md).

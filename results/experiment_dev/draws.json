@@ -28,6 +28,24 @@
  },
  {
   "task": "second_largest",
+  "candidate": "one_pass",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "second_largest",
   "candidate": "falsy_zero",
   "label": "buggy",
   "arm": "checker_random5",
@@ -54,6 +72,24 @@
   ]
  },
  {
+  "task": "second_largest",
+  "candidate": "falsy_zero",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([1, 0],)"
+   }
+  ]
+ },
+ {
   "task": "merge_intervals",
   "candidate": "sort_by_start",
   "label": "correct",
@@ -82,6 +118,24 @@
  },
  {
   "task": "merge_intervals",
+  "candidate": "sort_by_start",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "merge_intervals",
   "candidate": "tuples",
   "label": "correct",
   "arm": "checker_random5",
@@ -94,6 +148,24 @@
   "candidate": "tuples",
   "label": "correct",
   "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "merge_intervals",
+  "candidate": "tuples",
+  "label": "correct",
+  "arm": "checker_model5",
   "capped": false,
   "draws": [
    {
@@ -135,6 +207,24 @@
   ]
  },
  {
+  "task": "merge_intervals",
+  "candidate": "no_max",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([[1, 10], [2, 3]],)"
+   }
+  ]
+ },
+ {
   "task": "average",
   "candidate": "sum_len",
   "label": "correct",
@@ -155,6 +245,24 @@
     "proposed": 5,
     "malformed": 0,
     "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "average",
+  "candidate": "sum_len",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 4,
     "duplicate": 0,
     "timeouts": 0,
     "failing": null
@@ -190,6 +298,24 @@
  },
  {
   "task": "average",
+  "candidate": "fsum",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 4,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "average",
   "candidate": "running_total",
   "label": "correct",
   "arm": "checker_random5",
@@ -216,6 +342,24 @@
   ]
  },
  {
+  "task": "average",
+  "candidate": "running_total",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 4,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
   "task": "chunk",
   "candidate": "loop",
   "label": "correct",
@@ -243,6 +387,24 @@
   ]
  },
  {
+  "task": "chunk",
+  "candidate": "loop",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
   "task": "first_index",
   "candidate": "lower_bound",
   "label": "correct",
@@ -256,6 +418,24 @@
   "candidate": "lower_bound",
   "label": "correct",
   "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "first_index",
+  "candidate": "lower_bound",
+  "label": "correct",
+  "arm": "checker_model5",
   "capped": false,
   "draws": [
    {
@@ -298,6 +478,24 @@
  },
  {
   "task": "dedupe",
+  "candidate": "seen_set",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "dedupe",
   "candidate": "sorted_by_index",
   "label": "correct",
   "arm": "checker_random5",
@@ -310,6 +508,24 @@
   "candidate": "sorted_by_index",
   "label": "correct",
   "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "dedupe",
+  "candidate": "sorted_by_index",
+  "label": "correct",
+  "arm": "checker_model5",
   "capped": false,
   "draws": [
    {
@@ -342,6 +558,24 @@
    {
     "accepted": true,
     "proposed": 2,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fib",
+  "candidate": "iterative",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
     "malformed": 0,
     "unusable": 0,
     "duplicate": 0,
@@ -378,6 +612,24 @@
   ]
  },
  {
+  "task": "fib",
+  "candidate": "binet_float",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(71,)"
+   }
+  ]
+ },
+ {
   "task": "is_palindrome",
   "candidate": "filter_lower",
   "label": "correct",
@@ -406,6 +658,24 @@
  },
  {
   "task": "is_palindrome",
+  "candidate": "filter_lower",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 2,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "is_palindrome",
   "candidate": "two_pointer",
   "label": "correct",
   "arm": "checker_random5",
@@ -425,6 +695,24 @@
     "proposed": 3,
     "malformed": 0,
     "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "is_palindrome",
+  "candidate": "two_pointer",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 3,
     "duplicate": 0,
     "timeouts": 0,
     "failing": null
@@ -459,6 +747,24 @@
   ]
  },
  {
+  "task": "is_palindrome",
+  "candidate": "ascii_regex",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('a\u00e9',)"
+   }
+  ]
+ },
+ {
   "task": "word_freq",
   "candidate": "regex_dict",
   "label": "correct",
@@ -487,6 +793,24 @@
  },
  {
   "task": "word_freq",
+  "candidate": "regex_dict",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "word_freq",
   "candidate": "counter",
   "label": "correct",
   "arm": "checker_random5",
@@ -506,6 +830,24 @@
     "proposed": 4,
     "malformed": 0,
     "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "word_freq",
+  "candidate": "counter",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 5,
     "duplicate": 0,
     "timeouts": 0,
     "failing": null
@@ -540,6 +882,24 @@
   ]
  },
  {
+  "task": "word_freq",
+  "candidate": "word_class",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('abc123def',)"
+   }
+  ]
+ },
+ {
   "task": "normalize_path",
   "candidate": "stack",
   "label": "correct",
@@ -558,6 +918,24 @@
    {
     "accepted": true,
     "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "normalize_path",
+  "candidate": "stack",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
     "malformed": 0,
     "unusable": 0,
     "duplicate": 0,
@@ -595,6 +973,24 @@
  },
  {
   "task": "normalize_path",
+  "candidate": "dotdot_prefix",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('/a/...',)"
+   }
+  ]
+ },
+ {
+  "task": "normalize_path",
   "candidate": "normpath",
   "label": "buggy",
   "arm": "checker_random5",
@@ -621,6 +1017,24 @@
   ]
  },
  {
+  "task": "normalize_path",
+  "candidate": "normpath",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('//a',)"
+   }
+  ]
+ },
+ {
   "task": "parse_duration",
   "candidate": "regex",
   "label": "correct",
@@ -649,6 +1063,24 @@
  },
  {
   "task": "parse_duration",
+  "candidate": "regex",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "parse_duration",
   "candidate": "scan",
   "label": "correct",
   "arm": "checker_random5",
@@ -666,6 +1098,24 @@
    {
     "accepted": true,
     "proposed": 0,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "parse_duration",
+  "candidate": "scan",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
     "malformed": 0,
     "unusable": 0,
     "duplicate": 0,
@@ -703,6 +1153,24 @@
  },
  {
   "task": "topo_sort",
+  "candidate": "kahn",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "topo_sort",
   "candidate": "dfs",
   "label": "correct",
   "arm": "checker_random5",
@@ -720,6 +1188,24 @@
    {
     "accepted": true,
     "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "topo_sort",
+  "candidate": "dfs",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
     "malformed": 0,
     "unusable": 0,
     "duplicate": 0,
@@ -756,6 +1242,24 @@
   ]
  },
  {
+  "task": "topo_sort",
+  "candidate": "dedup_adjacency",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2, [(0, 1), (0, 1)])"
+   }
+  ]
+ },
+ {
   "task": "rotate",
   "candidate": "index_math",
   "label": "correct",
@@ -784,6 +1288,24 @@
  },
  {
   "task": "rotate",
+  "candidate": "index_math",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 2,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "rotate",
   "candidate": "zip_tuples",
   "label": "correct",
   "arm": "checker_random5",
@@ -803,6 +1325,24 @@
     "proposed": 5,
     "malformed": 0,
     "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "rotate",
+  "candidate": "zip_tuples",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
     "duplicate": 0,
     "timeouts": 0,
     "failing": null
@@ -828,6 +1368,24 @@
    {
     "accepted": true,
     "proposed": 2,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "roman_to_int",
+  "candidate": "right_to_left",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
     "malformed": 0,
     "unusable": 0,
     "duplicate": 0,
@@ -864,6 +1422,24 @@
   ]
  },
  {
+  "task": "roman_to_int",
+  "candidate": "missing_CD",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('CD',)"
+   }
+  ]
+ },
+ {
   "task": "shortest_path",
   "candidate": "bfs",
   "label": "correct",
@@ -882,6 +1458,24 @@
    {
     "accepted": true,
     "proposed": 2,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "shortest_path",
+  "candidate": "bfs",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
     "malformed": 0,
     "unusable": 0,
     "duplicate": 0,
@@ -919,6 +1513,24 @@
  },
  {
   "task": "shortest_path",
+  "candidate": "start_wall_unchecked",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([[1]],)"
+   }
+  ]
+ },
+ {
+  "task": "shortest_path",
   "candidate": "dfs_first_path",
   "label": "buggy",
   "arm": "checker_random5",
@@ -945,6 +1557,24 @@
   ]
  },
  {
+  "task": "shortest_path",
+  "candidate": "dfs_first_path",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([[0, 0, 0, 0], [0, 1, 1, 0], [0, 1, 0, 0], [0, 1, 0, 1], [0, 0, 0, 0]],)"
+   }
+  ]
+ },
+ {
   "task": "compare_versions",
   "candidate": "zip_longest",
   "label": "correct",
@@ -958,6 +1588,24 @@
   "candidate": "zip_longest",
   "label": "correct",
   "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "compare_versions",
+  "candidate": "zip_longest",
+  "label": "correct",
+  "arm": "checker_model5",
   "capped": false,
   "draws": [
    {
@@ -1000,6 +1648,24 @@
  },
  {
   "task": "compare_versions",
+  "candidate": "strip_zeros",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "compare_versions",
   "candidate": "index_loop",
   "label": "correct",
   "arm": "checker_random5",
@@ -1012,6 +1678,24 @@
   "candidate": "index_loop",
   "label": "correct",
   "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "compare_versions",
+  "candidate": "index_loop",
+  "label": "correct",
+  "arm": "checker_model5",
   "capped": false,
   "draws": [
    {
@@ -1054,6 +1738,24 @@
  },
  {
   "task": "compare_versions",
+  "candidate": "first_three",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('1.2.3.4', '1.2.3')"
+   }
+  ]
+ },
+ {
+  "task": "compare_versions",
   "candidate": "packed_number",
   "label": "buggy",
   "arm": "checker_random5",
@@ -1076,6 +1778,24 @@
     "duplicate": 0,
     "timeouts": 0,
     "failing": null
+   }
+  ]
+ },
+ {
+  "task": "compare_versions",
+  "candidate": "packed_number",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('1.1000', '2.0')"
    }
   ]
  },
@@ -1107,6 +1827,24 @@
   ]
  },
  {
+  "task": "compare_versions",
+  "candidate": "zero_padded",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('10000', '9999')"
+   }
+  ]
+ },
+ {
   "task": "top_k",
   "candidate": "heap",
   "label": "correct",
@@ -1120,6 +1858,24 @@
   "candidate": "heap",
   "label": "correct",
   "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "top_k",
+  "candidate": "heap",
+  "label": "correct",
+  "arm": "checker_model5",
   "capped": false,
   "draws": [
    {
@@ -1162,6 +1918,24 @@
  },
  {
   "task": "top_k",
+  "candidate": "two_sorts",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "top_k",
   "candidate": "sorted_most_common",
   "label": "correct",
   "arm": "checker_random5",
@@ -1174,6 +1948,24 @@
   "candidate": "sorted_most_common",
   "label": "correct",
   "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "top_k",
+  "candidate": "sorted_most_common",
+  "label": "correct",
+  "arm": "checker_model5",
   "capped": false,
   "draws": [
    {
@@ -1216,6 +2008,24 @@
  },
  {
   "task": "top_k",
+  "candidate": "lowercases",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['A'], 1)"
+   }
+  ]
+ },
+ {
+  "task": "top_k",
   "candidate": "string_counts",
   "label": "buggy",
   "arm": "checker_random5",
@@ -1243,6 +2053,24 @@
  },
  {
   "task": "top_k",
+  "candidate": "string_counts",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'b', 'b'], 1)"
+   }
+  ]
+ },
+ {
+  "task": "top_k",
   "candidate": "k_or_none",
   "label": "buggy",
   "arm": "checker_random5",
@@ -1255,6 +2083,24 @@
   "candidate": "k_or_none",
   "label": "buggy",
   "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['b', 'a', 'b'], 0)"
+   }
+  ]
+ },
+ {
+  "task": "top_k",
+  "candidate": "k_or_none",
+  "label": "buggy",
+  "arm": "checker_model5",
   "capped": false,
   "draws": [
    {
@@ -1297,6 +2143,24 @@
  },
  {
   "task": "balanced",
+  "candidate": "expected_closers",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "balanced",
   "candidate": "erase_pairs",
   "label": "correct",
   "arm": "checker_random5",
@@ -1324,6 +2188,24 @@
  },
  {
   "task": "balanced",
+  "candidate": "erase_pairs",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "balanced",
   "candidate": "index_stack",
   "label": "correct",
   "arm": "checker_random5",
@@ -1341,6 +2223,24 @@
    {
     "accepted": true,
     "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "balanced",
+  "candidate": "index_stack",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
     "malformed": 0,
     "unusable": 0,
     "duplicate": 0,
@@ -1378,6 +2278,24 @@
  },
  {
   "task": "balanced",
+  "candidate": "forgets_braces",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('{',)"
+   }
+  ]
+ },
+ {
+  "task": "balanced",
   "candidate": "three_passes",
   "label": "buggy",
   "arm": "checker_random5",
@@ -1405,6 +2323,24 @@
  },
  {
   "task": "balanced",
+  "candidate": "three_passes",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('(((())))',)"
+   }
+  ]
+ },
+ {
+  "task": "balanced",
   "candidate": "angle_brackets",
   "label": "buggy",
   "arm": "checker_random5",
@@ -1427,6 +2363,24 @@
     "duplicate": 0,
     "timeouts": 0,
     "failing": null
+   }
+  ]
+ },
+ {
+  "task": "balanced",
+  "candidate": "angle_brackets",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('<',)"
    }
   ]
  },
@@ -1459,6 +2413,24 @@
  },
  {
   "task": "to_base",
+  "candidate": "recursive",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 2,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "to_base",
   "candidate": "prepend",
   "label": "correct",
   "arm": "checker_random5",
@@ -1476,6 +2448,24 @@
    {
     "accepted": true,
     "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "to_base",
+  "candidate": "prepend",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
     "malformed": 0,
     "unusable": 0,
     "duplicate": 0,
@@ -1513,6 +2503,24 @@
  },
  {
   "task": "to_base",
+  "candidate": "largest_power",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "to_base",
   "candidate": "float_division",
   "label": "buggy",
   "arm": "checker_random5",
@@ -1540,6 +2548,24 @@
  },
  {
   "task": "to_base",
+  "candidate": "float_division",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(18446744073709551615, 16)"
+   }
+  ]
+ },
+ {
+  "task": "to_base",
   "candidate": "float_log",
   "label": "buggy",
   "arm": "checker_random5",
@@ -1562,6 +2588,24 @@
     "duplicate": 0,
     "timeouts": 0,
     "failing": null
+   }
+  ]
+ },
+ {
+  "task": "to_base",
+  "candidate": "float_log",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1000, 10)"
    }
   ]
  },
@@ -1593,6 +2637,24 @@
   ]
  },
  {
+  "task": "to_base",
+  "candidate": "hex_shortcut",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(-255, 16)"
+   }
+  ]
+ },
+ {
   "task": "wrap_text",
   "candidate": "word_list",
   "label": "correct",
@@ -1606,6 +2668,24 @@
   "candidate": "word_list",
   "label": "correct",
   "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "wrap_text",
+  "candidate": "word_list",
+  "label": "correct",
+  "arm": "checker_model5",
   "capped": false,
   "draws": [
    {
@@ -1648,6 +2728,24 @@
  },
  {
   "task": "wrap_text",
+  "candidate": "stdlib",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "wrap_text",
   "candidate": "two_pointer",
   "label": "correct",
   "arm": "checker_random5",
@@ -1660,6 +2758,24 @@
   "candidate": "two_pointer",
   "label": "correct",
   "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "wrap_text",
+  "candidate": "two_pointer",
+  "label": "correct",
+  "arm": "checker_model5",
   "capped": false,
   "draws": [
    {
@@ -1697,6 +2813,24 @@
     "duplicate": 0,
     "timeouts": 0,
     "failing": null
+   }
+  ]
+ },
+ {
+  "task": "wrap_text",
+  "candidate": "breaks_hyphens",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('a bb-cc', 5)"
    }
   ]
  },
@@ -1729,6 +2863,24 @@
  },
  {
   "task": "wrap_text",
+  "candidate": "spaces_only",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('a\\nb', 1)"
+   }
+  ]
+ },
+ {
+  "task": "wrap_text",
   "candidate": "byte_length",
   "label": "buggy",
   "arm": "checker_random5",
@@ -1751,6 +2903,24 @@
     "duplicate": 0,
     "timeouts": 0,
     "failing": null
+   }
+  ]
+ },
+ {
+  "task": "wrap_text",
+  "candidate": "byte_length",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('\u00e9 \u00e9', 3)"
    }
   ]
  }

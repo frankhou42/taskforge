@@ -159,3 +159,7 @@ This experiment is a small, controlled comparison: the same submissions and budg
 1. Done: the holdout is written and its hash is recorded above.
 2. Done: the model arm ran once on the development tasks, and prompt `v1` is chosen.
 3. Done: the two blind label reviews are scored, and every disagreement has a [written ruling](results/label_review/README.md).
+
+## Deviations
+
+- **January 1, 2027, before any scoring:** the run stopped after 341 of 360 calls at the $10 cap, which counts API list prices. No money was being spent, because the calls used the owner's Claude plan. The cap was raised to $12 for the 19 missing calls, all in the third repeat. Nothing else changed, and no verdict had been computed.

@@ -1,0 +1,7562 @@
+[
+ {
+  "task": "odd_patch_area",
+  "candidate": "strip_mask",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "strip_mask",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "strip_mask",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 1,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "corner_grid",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "corner_grid",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "corner_grid",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "interval_ends",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "interval_ends",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "interval_ends",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "strip_coordinates",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.5549999999999999,
+  "timeouts": 0
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "strip_coordinates",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "strip_coordinates",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(0, 0, 1152921504606846975, 1)],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(0, 0, 3, 1152921504606846975)],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(1152921504606846975, 0, 1152921504606846976, 1)],)"
+   }
+  ]
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "ordered_scan",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 1.0,
+  "timeouts": 0
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "ordered_scan",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "ordered_scan",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(3, 0, 4, 1), (0, 0, 1, 1)],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(5, 0, 6, 1), (0, 0, 1, 1)],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(5, 0, 6, 1), (0, 0, 1, 1)],)"
+   }
+  ]
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "corner_order",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 1.0,
+  "timeouts": 0
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "corner_order",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "odd_patch_area",
+  "candidate": "corner_order",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(0, 2, 2, 0), (5, 5, 6, 6)],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(0, 2, 3, 0), (10, 10, 11, 11)],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(0, 2, 2, 0), (5, 5, 6, 6)],)"
+   }
+  ]
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "row_masks",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "row_masks",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "row_masks",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "shifted_cells",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "shifted_cells",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "shifted_cells",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "row_windows",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "row_windows",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "row_windows",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "column_blocks",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.28500000000000003,
+  "timeouts": 0
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "column_blocks",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "column_blocks",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['0000000000', '0000000000'], ['0'])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['0000000000', '0000000000'], ['0'])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['0000000000', '0000000000'], ['0'])"
+   }
+  ]
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "window_cache",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.040000000000000036,
+  "timeouts": 0
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "window_cache",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "window_cache",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['0', '1', '0', '0', '0'], ['0', '0', '0'])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['0', '0', '0', '1', '0', '0'], ['0', '0', '0'])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['0', '0', '0', '1', '0'], ['0', '0', '0'])"
+   }
+  ]
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "word_rows",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "word_rows",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "stencil_anchors",
+  "candidate": "word_rows",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['11111111111111111111111111111111'], ['1'])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['00000000000000000000000000000001'], ['1'])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['00000000000000000000000000000001'], ['1'])"
+   }
+  ]
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "direction_table",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "direction_table",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "direction_table",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "angle_runs",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "angle_runs",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "angle_runs",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "occlusion",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "occlusion",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "occlusion",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "primary_coordinate",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 1.0,
+  "timeouts": 0
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "primary_coordinate",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "primary_coordinate",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "((0, 0), [(-1, 0), (-2, 0)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "((0, 0), [(-1, 1), (-2, 2)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "((0, 0), [(-1, 0), (-2, 0)])"
+   }
+  ]
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "distance_key",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "distance_key",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "distance_key",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "((0, 0), [(1152921504606846976, 0), (1152921504606846975, 0)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "((-1152921504606846976, 0), [(1152921504606846976, 0), (1152921504606846975, 0)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "((-1152921504606846976, 0), [(1152921504606846976, 0), (1152921504606846975, 0)])"
+   }
+  ]
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "range_initialization",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "range_initialization",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ray_beacons",
+  "candidate": "range_initialization",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "((-1152921504606846976, 0), [(1152921504606846976, 0)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "((-1152921504606846976, 0), [(1152921504606846976, 0)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "((-1152921504606846976, 0), [(1152921504606846976, 0)])"
+   }
+  ]
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "obstacle_lists",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "obstacle_lists",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "obstacle_lists",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "row_footprints",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "row_footprints",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "row_footprints",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "drop_distances",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "drop_distances",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "drop_distances",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "relax_rows",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.92,
+  "timeouts": 0
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "relax_rows",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "relax_rows",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['.X', 'X.', '#.', '..'],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['.X', 'X.', '#.', '..'],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['X.', '.X', '.#', '..'],)"
+   }
+  ]
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "column_words",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "column_words",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "column_words",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['X', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '#'],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['X', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '#'],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['X', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', '.', 'X'],)"
+   }
+  ]
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "linear_positions",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.17000000000000004,
+  "timeouts": 0
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "linear_positions",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "settle_slabs",
+  "candidate": "linear_positions",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['...XX', 'XXXX.'],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['...XX', 'XXXX.'],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['...XX', 'XXXX.'],)"
+   }
+  ]
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "event_split",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "event_split",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "event_split",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "caret_jump",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "caret_jump",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "caret_jump",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "position_walk",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "position_walk",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "position_walk",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "bom_prefix",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "bom_prefix",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "bom_prefix",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('\\ufeffabc',)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('\\ufeffabc',)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('\\ufeffabc',)"
+   }
+  ]
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "end_terminator",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "end_terminator",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "end_terminator",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('^hide;x^show',)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('abc^hide',)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('abc^hide',)"
+   }
+  ]
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "unicode_breaks",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "unicode_breaks",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "mask_switches",
+  "candidate": "unicode_breaks",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('^hide;a\\u2028b',)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('^hide;a\\u2028b',)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('^hide;a\\u2028b',)"
+   }
+  ]
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "length_regex",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "length_regex",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "length_regex",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "header_state",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "header_state",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "header_state",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "iterator_frames",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "iterator_frames",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "iterator_frames",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "bounded_counter",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "bounded_counter",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "bounded_counter",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('65536|',)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('65536|',)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('65536|',)"
+   }
+  ]
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "strip_terminator",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.27,
+  "timeouts": 0
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "strip_terminator",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "strip_terminator",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('2|a\\n',)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('1|\\n',)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('1|\\n',)"
+   }
+  ]
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "terminal_empties",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.14500000000000002,
+  "timeouts": 0
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "terminal_empties",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "unpack_fields",
+  "candidate": "terminal_empties",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('0|',)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('0|',)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "('0|',)"
+   }
+  ]
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "ordered_record",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "ordered_record",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "ordered_record",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "field_histories",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "field_histories",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "field_histories",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "active_positions",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "active_positions",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "active_positions",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "escaped_payloads",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "escaped_payloads",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "escaped_payloads",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['a=x\\\\ny'],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['a=x\\\\ny'],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['a=x\\\\ny'],)"
+   }
+  ]
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "identifier_key",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.985,
+  "timeouts": 0
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "identifier_key",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "identifier_key",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['a_b=1', 'ab=2'],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['a_b=1', 'ab=2'],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['a_b=1', 'ab=2'],)"
+   }
+  ]
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "append_buffers",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.44999999999999996,
+  "timeouts": 0
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "append_buffers",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fold_edits",
+  "candidate": "append_buffers",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['a+=x', 'a!', 'a+=y'],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['a+=x', 'a!', 'a+=y'],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(['a+=x', 'a!', 'a+=y'],)"
+   }
+  ]
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "capture_lookup",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "capture_lookup",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 0,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "capture_lookup",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "capture_priority",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "capture_priority",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 0,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "capture_priority",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "value_index",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "value_index",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 0,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "value_index",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "expression_literals",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.32999999999999996,
+  "timeouts": 0
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "expression_literals",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 0,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "expression_literals",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(('=a.c',), ('abc',))"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(('=.',), ('a',))"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(('=a.c',), ('abc',))"
+   }
+  ]
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "nonempty_wildcard",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.375,
+  "timeouts": 0
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "nonempty_wildcard",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 0,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "nonempty_wildcard",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(('_',), ('',))"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(('_',), ('',))"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(('_',), ('',))"
+   }
+  ]
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "numbered_names",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "numbered_names",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 0,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "fit_cells",
+  "candidate": "numbered_names",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(('+a01',), ('x',))"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(('+a01', '+a1'), ('x', 'y'))"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(('+a01', '+a1'), ('x', 'y'))"
+   }
+  ]
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_delta",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_delta",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_delta",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_inventory",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_inventory",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_inventory",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_slips",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_slips",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_slips",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 1,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_units",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.605,
+  "timeouts": 0
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_units",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1000000000000000000, [('hold', 'cyan', 5), ('use', 'cyan', 2), ('release', 'cyan', 8)])"
+   }
+  ]
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_units",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1152921504606846975, [('adjust', None, 0)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1152921504606846975, [('adjust', None, 0)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1152921504606846976, [('adjust', None, -1)])"
+   }
+  ]
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_names",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 1.0,
+  "timeouts": 0
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_names",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_names",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(7, [('hold', '', 5), ('use', '', 2), ('release', '', 8)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(5, [('hold', '', 3)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(7, [('hold', '', 5), ('use', '', 2), ('release', '', 8)])"
+   }
+  ]
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_storage",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_storage",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "ink_escrow",
+  "candidate": "ink_storage",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1152921504606846976, [('adjust', None, 1)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1152921504606846976, [('adjust', None, 1)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1152921504606846976, [('adjust', None, 1)])"
+   }
+  ]
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_lanes",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_lanes",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_lanes",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_tickets",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_tickets",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_tickets",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_notices",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_notices",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_notices",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_limit",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.30500000000000005,
+  "timeouts": 0
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_limit",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_limit",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(0, [('submit', 'a'), ('submit', 'b'), ('escalate', 'a'), ('escalate', 'b'), ('review',), ('submit', 'c'), ('review',), ('review',)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, [('submit', 'a'), ('escalate', 'a'), ('submit', 'b'), ('escalate', 'b'), ('review',), ('review',), ('submit', 'c'), ('submit', 'd'), ('escalate', 'd'), ('review',), ('review',)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, [('submit', 'a'), ('escalate', 'a'), ('submit', 'b'), ('escalate', 'b'), ('review',), ('review',), ('submit', 'c'), ('submit', 'd'), ('escalate', 'd'), ('review',), ('review',)])"
+   }
+  ]
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_intake",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 1.0,
+  "timeouts": 0
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_intake",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_intake",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, [('submit', ''), ('review',)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, [('submit', ''), ('review',)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, [('submit', ''), ('review',)])"
+   }
+  ]
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_abandon",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.040000000000000036,
+  "timeouts": 0
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_abandon",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "review_carousel",
+  "candidate": "review_abandon",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, [('submit', 'u1'), ('submit', 'u2'), ('submit', 'r'), ('escalate', 'u1'), ('escalate', 'u2'), ('review',), ('cancel', 'r'), ('submit', 'r'), ('review',), ('review',)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, [('submit', 'a'), ('escalate', 'a'), ('submit', 'b'), ('review',), ('submit', 'c'), ('escalate', 'c'), ('cancel', 'b'), ('submit', 'd'), ('review',), ('review',)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, [('submit', 'x'), ('submit', 'u1'), ('submit', 'u2'), ('escalate', 'u1'), ('escalate', 'u2'), ('review',), ('cancel', 'x'), ('submit', 'y'), ('review',), ('review',)])"
+   }
+  ]
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_timestamps",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_timestamps",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_timestamps",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_deadlines",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_deadlines",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_deadlines",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_shelf",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_shelf",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_shelf",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_payloads",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.28500000000000003,
+  "timeouts": 0
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_payloads",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_payloads",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, [('write', 'k', 1152921504606846975, 5), ('read', 'k')])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2, [('write', 'a', 1152921504606846975, 10), ('read', 'a')])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2, [('write', 'a', 1152921504606846975, 5), ('read', 'a')])"
+   }
+  ]
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_calendar",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.6699999999999999,
+  "timeouts": 0
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_calendar",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_calendar",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2, [('write', 'a', 1, 3), ('write', 'b', 2, 2), ('read', 'a'), ('read', 'a'), ('read', 'b')])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2, [('write', 'a', 1, 2), ('write', 'b', 2, 1), ('read', 'a')])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2, [('write', 'a', 1, 3), ('write', 'b', 2, 2), ('read', 'x'), ('read', 'a'), ('read', 'b')])"
+   }
+  ]
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_slots",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.14500000000000002,
+  "timeouts": 0
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_slots",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "specimen_cache",
+  "candidate": "cache_slots",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, [('write', 'a', 1, 10), ('write', 'b', 2, 0), ('read', 'a')])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, [('write', 'a', 1, 10), ('write', 'b', 2, 0), ('read', 'a')])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, [('write', 'a', 1, 10), ('write', 'b', 2, 0), ('read', 'a')])"
+   }
+  ]
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_routes",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_routes",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_routes",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_shuttles",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_shuttles",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_shuttles",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_steps",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_steps",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_steps",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_arrivals",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.38,
+  "timeouts": 0
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_arrivals",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_arrivals",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([0, 1], [(0, 2), (0, -2)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([1], [(0, 1), (0, -2)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([2, 0], [(0, 1), (0, -1)])"
+   }
+  ]
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_transfers",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.53,
+  "timeouts": 0
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_transfers",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_transfers",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([1, -1, 0], [(0, 2), (1, 3), (0, 2)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([1, 1, 0], [(0, 1), (1, 2), (0, 1)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([1, 1, 0, 0], [(0, 1), (1, 4), (0, 2)])"
+   }
+  ]
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_endgame",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.665,
+  "timeouts": 0
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_endgame",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "shuttle_duel",
+  "candidate": "duel_endgame",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([], [(0, 1), (1, 1), (0, 1)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([], [(0, 1), (1, 1), (0, 1)])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([], [(0, 1), (1, 1), (0, 1)])"
+   }
+  ]
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "quota_rank",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "quota_rank",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "quota_rank",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "residue_groups",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "residue_groups",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "residue_groups",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "priority_counts",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "priority_counts",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "priority_counts",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "fractional_priority",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.33999999999999997,
+  "timeouts": 0
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "fractional_priority",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "fractional_priority",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1000000000000000000000000, [1, 2])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, [999999999999999999999999, 1000000000000000000000000])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1000000000000000000000000, [1, 2])"
+   }
+  ]
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "direct_recipient",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.14500000000000002,
+  "timeouts": 0
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "direct_recipient",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(8, [2])"
+   }
+  ]
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "direct_recipient",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 1,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(5, [3])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(5, [3])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(5, [3])"
+   }
+  ]
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "weight_priority",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.03500000000000003,
+  "timeouts": 0
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "weight_priority",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "allocate_rebate",
+  "candidate": "weight_priority",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2, [1, 3])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2, [1, 3])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2, [1, 3])"
+   }
+  ]
+ },
+ {
+  "task": "label_ink",
+  "candidate": "column_cycles",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "label_ink",
+  "candidate": "column_cycles",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "label_ink",
+  "candidate": "column_cycles",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "label_ink",
+  "candidate": "aligned_blocks",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "label_ink",
+  "candidate": "aligned_blocks",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "label_ink",
+  "candidate": "aligned_blocks",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "label_ink",
+  "candidate": "prefix_states",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "label_ink",
+  "candidate": "prefix_states",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "label_ink",
+  "candidate": "prefix_states",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "label_ink",
+  "candidate": "signed_sections",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.030000000000000027,
+  "timeouts": 0
+ },
+ {
+  "task": "label_ink",
+  "candidate": "signed_sections",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(-3, 0, 2)"
+   }
+  ]
+ },
+ {
+  "task": "label_ink",
+  "candidate": "signed_sections",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(-3, 0, 2)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(-3, 0, 1)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(-3, 0, 1)"
+   }
+  ]
+ },
+ {
+  "task": "label_ink",
+  "candidate": "print_columns",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.17500000000000004,
+  "timeouts": 0
+ },
+ {
+  "task": "label_ink",
+  "candidate": "print_columns",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "label_ink",
+  "candidate": "print_columns",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(0, 0, 24)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(0, 0, 24)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(0, 0, 24)"
+   }
+  ]
+ },
+ {
+  "task": "label_ink",
+  "candidate": "paired_ranges",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.22499999999999998,
+  "timeouts": 0
+ },
+ {
+  "task": "label_ink",
+  "candidate": "paired_ranges",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(-3, 1000000000000000000, 2)"
+   }
+  ]
+ },
+ {
+  "task": "label_ink",
+  "candidate": "paired_ranges",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(-1, 5, 1)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(-1, 5, 1)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(-1, 5, 1)"
+   }
+  ]
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "orbit_counts",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "orbit_counts",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "orbit_counts",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "phase_weights",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "phase_weights",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "phase_weights",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "month_streams",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "month_streams",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "month_streams",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "phase_advance",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "phase_advance",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "phase_advance",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2000, 1, 2400, 1, 4800, 15)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2000, 1, 2400, 1, 4800, 15)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2000, 1, 2400, 1, 4800, 1)"
+   }
+  ]
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "calendar_recurrence",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.18500000000000005,
+  "timeouts": 0
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "calendar_recurrence",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "calendar_recurrence",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2090, 1, 2130, 1, 12, 1)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1801, 1, 2300, 12, 12, 1)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1880, 3, 1950, 3, 12, 1)"
+   }
+  ]
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "single_marker",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.19999999999999996,
+  "timeouts": 0
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "single_marker",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2025, 2, 2025, 6, 1000, 31)"
+   }
+  ]
+ },
+ {
+  "task": "marker_weekdays",
+  "candidate": "single_marker",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2023, 2, 2023, 2, 1, 31)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2025, 2, 2025, 2, 1, 31)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(2025, 2, 2025, 2, 1, 31)"
+   }
+  ]
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "adjacent_marks",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "adjacent_marks",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "adjacent_marks",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "cross_products",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "cross_products",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "cross_products",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "common_lattice",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "common_lattice",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "common_lattice",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "tick_tiebreak",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.96,
+  "timeouts": 0
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "tick_tiebreak",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "tick_tiebreak",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, 2, [4, 2])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, 2, [4, 2])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1, 2, [4, 2])"
+   }
+  ]
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "point_tiebreak",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "point_tiebreak",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "point_tiebreak",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(19999999999600000000001, 19999999999800000000000, [100000000000, 99999999999])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(999999999997000000000001, 999999999999000000000000, [500000000000, 999999999999])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(1200000000000000005, 12, [2, 3])"
+   }
+  ]
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "rounded_marks",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.010000000000000009,
+  "timeouts": 0
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "rounded_marks",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "nearest_tick",
+  "candidate": "rounded_marks",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(3, 2, [1])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(3, 2, [1])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "(3, 2, [1])"
+   }
+  ]
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_stack",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_stack",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_stack",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_records",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_records",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_records",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_routes",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_routes",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_routes",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 1,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_keys",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.385,
+  "timeouts": 0
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_keys",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_keys",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(1152921504606846975, [(0, [(1152921504606846976, [])])])],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 3,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(-1152921504606846976, [(0, [(-1152921504606846975, [(7, [])])])])],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(1152921504606846976, [(5, [(1152921504606846975, [(7, [])])])])],)"
+   }
+  ]
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_roots",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.955,
+  "timeouts": 0
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_roots",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_roots",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(2, []), (1, [])],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(2, []), (1, [])],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(2, []), (1, [])],)"
+   }
+  ]
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_cache",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.995,
+  "timeouts": 0
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_cache",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 4,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "prune_echoes",
+  "candidate": "echo_cache",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(1, [(5, [(1, [])])]), (3, [(5, [(1, [])])])],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(1, [(2, [(1, [])])]), (5, [(2, [(1, [])])])],)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([(1, [(2, [(1, [])])]), (3, [(2, [(1, [])])])],)"
+   }
+  ]
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_links",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_links",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_links",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_push",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_push",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_push",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_layers",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_layers",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_layers",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_cash",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.015000000000000013,
+  "timeouts": 0
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_cash",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_cash",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([-1152921504606846976, 1, -1152921504606846976], 576460752303423488)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([0, 2, 1, 0, 3, 1], 1152921504606846976)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([-1152921504606846976, 1152921504606846975, -1152921504606846976], 1152921504606846975)"
+   }
+  ]
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_reopen",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 1.0,
+  "timeouts": 0
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_reopen",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_reopen",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([5, 0, 5, 0, 5], 100)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([5, 1, 5, 1, 5], 10)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([5, 5, 5], 10)"
+   }
+  ]
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_cost_table",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_cost_table",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "seam_plan",
+  "candidate": "seam_cost_table",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([1, 2, 3, 4, 5, 6, 7, 8], 1152921504606846976)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([1, 2, 3, 4, 5, 6, 7, 8, 9], 1152921504606846976)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([1, 2, 3, 4, 5, 6, 7, 8], 1152921504606846976)"
+   }
+  ]
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_index",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_index",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_index",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_columns",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_columns",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_columns",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_merge",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_merge",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_merge",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_precision",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.46499999999999997,
+  "timeouts": 0
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_precision",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_precision",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([{'a': 1152921504606846975}], 1)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([{'a': 9007199254740993}], 1)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 2,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([{'a': 1152921504606846975}, {'a': 1152921504606846975}], 2)"
+   }
+  ]
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_dotted",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.11499999999999999,
+  "timeouts": 0
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_dotted",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_dotted",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([{'a': {'z': 1}, 'a!': 2}], 1)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([{'a!': 1, 'a': {'c': 2}}], 1)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([{'a': {'b': 1}, 'a!': 2}], 1)"
+   }
+  ]
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_snapshots",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0050000000000000044,
+  "timeouts": 0
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_snapshots",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 3,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([{'tray': {'slot': 3}}, {'tray': {'slot': 3}}, {'tray': {'slot': 3}}], 2)"
+   }
+  ]
+ },
+ {
+  "task": "path_tallies",
+  "candidate": "tally_snapshots",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([{'p': 2}, {'p': 2}], 2)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([{'p': 2}, {'p': 2}], 2)"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([{'p': 2}, {'p': 7}, {'p': 2}], 3)"
+   }
+  ]
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_rows",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_rows",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_rows",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_prefix_max",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_prefix_max",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_prefix_max",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_bits",
+  "label": "correct",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_bits",
+  "label": "correct",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_bits",
+  "label": "correct",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_magnitude",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_magnitude",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_magnitude",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([0, 1], [1152921504606846976, -1152921504606846976])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 1,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([0], [1152921504606846975, -1152921504606846976])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([0], [-1152921504606846976, 1152921504606846975])"
+   }
+  ]
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_words",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.0,
+  "timeouts": 0
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_words",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_words",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([5], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5])"
+   },
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])"
+   }
+  ]
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_cursor",
+  "label": "buggy",
+  "arm": "checker_random5",
+  "capped": false,
+  "reject_rate": 0.985,
+  "timeouts": 0
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_cursor",
+  "label": "buggy",
+  "arm": "checker_edge5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": true,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": null
+   }
+  ]
+ },
+ {
+  "task": "offset_agreement",
+  "candidate": "offset_cursor",
+  "label": "buggy",
+  "arm": "checker_model5",
+  "capped": false,
+  "draws": [
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([5, 1, 2], [1, 2, 5])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([1, 2, 3], [2, 3, 1])"
+   },
+   {
+    "accepted": false,
+    "proposed": 5,
+    "malformed": 0,
+    "unusable": 0,
+    "duplicate": 0,
+    "timeouts": 0,
+    "failing": "([5, 1, 2, 3], [1, 2, 3, 5])"
+   }
+  ]
+ }
+]

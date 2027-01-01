@@ -64,6 +64,14 @@ The first draft of this design asked a person to write the holdout and a person 
 - **Holdout writer:** OpenAI's Codex CLI, because the model being tested is a Claude model. A Claude agent starts the runs and passes on errors from the check, but writes no task. The session that develops the method gets only the hash and counts.
 - **Label reviewers:** Codex and a separate Claude agent, each working alone from the blind sheet.
 
+The holdout was finished on January 1, 2027, before the model arm had run on anything:
+
+- **Hash:** `ab4b7f129c3ccae5dd139a3adbfde20437bb08d5309dde8859505b9d96f30e61` (20 tasks, 160 submissions)
+- **Writer:** Codex CLI 0.170.0 at high effort. The configured model was `gpt-6.2-sol`; the logs don't name it.
+- **Label check:** a fresh Codex session judged all 160 submissions without labels. It agreed on 156 and found 4 unclear, because of 2 ambiguous specs. Codex reworded 8 specs in all, the 2 ambiguous ones and others whose input limits weren't stated. No label changed. The blind check was not repeated after the rewording.
+- **Order of work:** in 2 tasks a hidden test changed after freezing, and all 8 submissions were rewritten, as the rules require.
+- **Possible cue:** correct submissions are longer on average (20.7 lines against 17.3).
+
 This is weaker than using people, and every report of the result has to say so:
 
 - The bugs are what an LLM thinks people get wrong, not mistakes people made. Another LLM may find them easier to spot than real ones, which would favor the model arm.
@@ -144,6 +152,6 @@ This experiment is a small, controlled comparison: the same submissions and budg
 
 ## Before freezing
 
-1. The holdout is written as described above, and its hash is recorded here.
-2. The model arm is run on the development tasks and the prompt is chosen.
-3. The two blind label reviews are scored, and every disagreement is settled in writing.
+1. Done: the holdout is written and its hash is recorded above.
+2. **Open:** the model arm is run on the development tasks and the prompt is chosen.
+3. Done: the two blind label reviews are scored, and every disagreement has a [written ruling](results/label_review/README.md).

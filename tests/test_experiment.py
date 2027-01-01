@@ -3,7 +3,7 @@ import json
 
 import pytest
 
-from taskforge import experiment, propose
+from taskforge import experiment, manifest, propose, stats
 from taskforge.extra import passes_checker
 from taskforge.tasks import DEV_TASKS
 
@@ -51,3 +51,16 @@ def test_unfrozen_design_blocks_the_holdout(tmp_path):
     f.write_text("raise RuntimeError('holdout was opened')\n")
     with pytest.raises(SystemExit, match="refusing to touch the holdout"):
         experiment.main(["score", "--holdout", str(f), "--out", str(tmp_path)])
+
+
+def test_published_holdout_is_the_one_that_was_frozen():
+    design = (experiment.ROOT / "DESIGN.md").read_text()
+    assert manifest.content_hash(experiment.ROOT / "holdout") in design
+
+
+def test_recorded_holdout_rows_give_the_published_result():
+    folder = experiment.ROOT / "results" / "experiment_holdout"
+    result = json.loads((folder / "result.json").read_text())
+    again = json.loads(json.dumps(stats.analyze(json.loads((folder / "rows.json").read_text()))))
+    assert {k: result[k] for k in again} == again
+    assert stats.outcome(again) == "stretch"

@@ -1,0 +1,153 @@
+{
+  "seed": 0,
+  "draws": 10000,
+  "tasks": 20,
+  "arms": {
+    "examples_only": {
+      "false_pass": {
+        "count": 80.0,
+        "total": 100,
+        "rate": 0.8
+      },
+      "false_reject": {
+        "count": 0.0,
+        "total": 60,
+        "rate": 0.0
+      }
+    },
+    "hidden_exact": {
+      "false_pass": {
+        "count": 61.0,
+        "total": 100,
+        "rate": 0.61
+      },
+      "false_reject": {
+        "count": 0.0,
+        "total": 60,
+        "rate": 0.0
+      }
+    },
+    "hidden_repr": {
+      "false_pass": {
+        "count": 61.0,
+        "total": 100,
+        "rate": 0.61
+      },
+      "false_reject": {
+        "count": 0.0,
+        "total": 60,
+        "rate": 0.0
+      }
+    },
+    "hidden_checker": {
+      "false_pass": {
+        "count": 60.0,
+        "total": 100,
+        "rate": 0.6
+      },
+      "false_reject": {
+        "count": 0.0,
+        "total": 60,
+        "rate": 0.0
+      }
+    },
+    "checker_random5": {
+      "false_pass": {
+        "count": 39.625,
+        "total": 100,
+        "rate": 0.39625
+      },
+      "false_reject": {
+        "count": 0.0,
+        "total": 60,
+        "rate": 0.0
+      }
+    },
+    "checker_edge5": {
+      "false_pass": {
+        "count": 54.0,
+        "total": 100,
+        "rate": 0.54
+      },
+      "false_reject": {
+        "count": 0.0,
+        "total": 60,
+        "rate": 0.0
+      }
+    },
+    "checker_model5": {
+      "false_pass": {
+        "count": 0.3333333333333333,
+        "total": 100,
+        "rate": 0.003333333333333333,
+        "by_repeat": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "false_reject": {
+        "count": 0.0,
+        "total": 60,
+        "rate": 0.0,
+        "by_repeat": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "false_pass_gain": {
+    "diff": 0.39291666666666664,
+    "low": 0.3354304166666666,
+    "high": 0.44765,
+    "tasks": 20,
+    "tasks_above_zero": 20
+  },
+  "extra_false_rejects": {
+    "hidden_checker": {
+      "diff": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "tasks": 20,
+      "tasks_above_zero": 0,
+      "zero_event_task_bound": 0.13910834066826516
+    },
+    "checker_random5": {
+      "diff": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "tasks": 20,
+      "tasks_above_zero": 0,
+      "zero_event_task_bound": 0.13910834066826516
+    }
+  },
+  "gain_over_edge": {
+    "diff": 0.5366666666666666,
+    "low": 0.48666666666666664,
+    "high": 0.58,
+    "tasks": 20,
+    "tasks_above_zero": 20
+  },
+  "meta": {
+    "split": "holdout",
+    "commit": "80c5966",
+    "python": "3.13.17",
+    "budget": 5,
+    "random_seeds": 200,
+    "repeats": 3,
+    "prompt_version": "v1",
+    "model_usage": {
+      "calls": 360,
+      "errors": 0,
+      "cost_usd": 10.29177999999999,
+      "latency_s": 3735.625999999998,
+      "input_tokens": 843225,
+      "output_tokens": 345944,
+      "models": [
+        "claude-opus-5-5"
+      ]
+    }
+  }
+}

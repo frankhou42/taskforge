@@ -1,6 +1,6 @@
 # TaskForge
 
-A small benchmark for **graders**, not for solvers. It contains 15 Python coding tasks and 60 candidate answers, each individually labeled correct or buggy. Claude, an AI model, wrote the tasks, candidates, labels and code; the automated checks below test the labels, but no person has reviewed them yet. Four common ways of grading code are run over every candidate, and their verdicts are compared with the labels. The output answers two questions for each grader: which buggy answers did it let through, and which correct answers did it reject?
+A small benchmark for **graders**, not for solvers. It contains 15 Python coding tasks and 60 candidate answers, each individually labeled correct or buggy. Claude, an AI model, wrote the tasks, candidates, labels and code; the automated checks below test the labels, and two LLMs reviewed a sample of them blind ([results](results/label_review/README.md)). No person has reviewed them. Four common ways of grading code are run over every candidate, and their verdicts are compared with the labels. The output answers two questions for each grader: which buggy answers did it let through, and which correct answers did it reject?
 
 ```
 $ uv run taskforge
@@ -83,32 +83,34 @@ Each candidate runs in a separate Python process with a per-call `SIGALRM` timeo
 - Some labels depend on how the spec is read. Where it matters, the spec states the rule (tuples allowed, int required, don't mutate the input, `...` is an ordinary name). The note on each candidate explains its label.
 - The checker grader uses the same validity checker as the oracle. Its low false-fail rate is partly by construction. Its false-pass rate is not, because it runs only the hidden tests.
 
-## Next: do model-proposed tests beat random ones?
+## Experiment: do model-proposed tests beat random ones?
 
-[DESIGN.md](DESIGN.md) is the protocol for an experiment on a private holdout. It has not been run yet. It needs tasks written by people outside this project ([HOLDOUT.md](HOLDOUT.md)), a person to review the labels, and paid model calls.
+**Yes, on a private test set, by a wide margin.** Every grader gets 5 extra inputs per submission. The [design](DESIGN.md) was frozen before the run.
 
-The random arm has been run on the 20 development tasks. They were used to build the method, so this is a guide to what to look for, not a result. Bugs caught, by kind of mistake:
+| Grader | Buggy accepted, of 100 | Correct rejected, of 60 |
+|---|---:|---:|
+| Hidden tests with the checker | 60 | 0 |
+| + up to 5 simple edge cases | 54 | 0 |
+| + 5 random inputs (average) | 39.6 | 0 |
+| + 5 inputs from Claude Opus 5.5 (average) | **0.3** | 0 |
 
-| Kind | Bugs | Checker | Checker + 5 random inputs |
-|---|---:|---:|---:|
-| boundary | 12 | 9 | 10.5 |
-| ordering | 5 | 5 | 5 |
-| partial (handles only some allowed inputs) | 22 | 8 | 13.9 |
-| numeric | 9 | 3 | **3** |
-| mutation | 2 | 2 | 2 |
-| algorithm | 10 | 7 | 8.2 |
+That is 39.3 points fewer false passes than random inputs (95% interval 33.5 to 44.8), for about 3 cents per submission at API list prices.
 
-Random inputs help most with partial implementations and not at all with numeric bugs, which need one particular value: `fib(71)`, a version component of 1000 or more, `243` in base 3. A model that reads the code has the most room to help there. All the misses, each with an input that exposes it, are in [`results/experiment_dev/report.md`](results/experiment_dev/report.md). Claude assigned the kinds, and nobody has reviewed them.
+**The main limit:** another company's LLM (OpenAI's Codex) wrote these bugs, and many are visible in the code. Bugs by people may be harder to spot, so this isn't a catch rate for real code. The model also read the code, and the random inputs couldn't.
+
+[The full note](results/experiment_holdout/README.md) has three failures, the limits and how to check the numbers. On the 20 [development tasks](results/experiment_dev/report.md), which Claude wrote, the model caught all 26 bugs that the checker missed.
 
 ```sh
-uv run python -m taskforge.experiment score                              # checker and random arms, no network
-uv run --extra experiment python -m taskforge.experiment propose --max-usd 10   # model arm, costs money
+uv run python -m taskforge.experiment score                              # development tasks, from recorded answers
+uv run python -m taskforge.experiment score --holdout holdout            # the table above, from recorded answers
+uv run python -m taskforge.experiment propose --via claude-code          # model arm, with your Claude plan
+uv run --extra experiment python -m taskforge.experiment propose --max-usd 10   # the same through the API, costs money
 uv run python -m taskforge.manifest PATH                                 # check a holdout (see HOLDOUT.md)
 uv run python -m taskforge.review make --out ../label-review             # 24 specs and submissions, no labels
-uv run python -m taskforge.review score ../label-review/answers.csv      # compare a person's answers with the labels
+uv run python -m taskforge.review score ../label-review/answers.csv      # compare the answers with the labels
 ```
 
-`review` is for the second person. The sheet leaves out submission names, notes and labels. The score lists every disagreement and every spec the reviewer found unclear, and runs the failing inputs they give.
+`review` is for a second reviewer, a person or an LLM. The sheet leaves out submission names, notes and labels. The score lists every disagreement and every spec the reviewer found unclear, and runs the failing inputs they give.
 
 ## Run it
 
@@ -129,8 +131,10 @@ src/taskforge/graders.py      the four graders + validity function
 src/taskforge/evaluate.py     sanity checks, label oracle, double grading run
 src/taskforge/__main__.py     CLI and report writer
 src/taskforge/families.py     kinds of mistakes, and catch rates per kind
-src/taskforge/review.py       blind label review by a second person
+src/taskforge/review.py       blind label review by a second reviewer
+src/taskforge/experiment.py   the experiment: run the model, score all arms
 src/taskforge/tasks/*.py      the 15 tasks, 5 development tasks and the timed Fibonacci variant, with candidates, notes, witnesses
+holdout/                      the 20 tasks of the experiment, written by Codex
 tests/test_harness.py         tests for the harness itself
 ```
 

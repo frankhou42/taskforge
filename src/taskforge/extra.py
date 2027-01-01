@@ -1,6 +1,6 @@
-"""The two extended arms: hidden_checker plus up to BUDGET extra inputs.
+"""The extended arms: hidden_checker plus up to BUDGET extra inputs.
 
-Both arms go through the same code. An extra input is usable if the task
+All arms go through the same code. An extra input is usable if the task
 accepts it and the reference solution answers it validly within REF_TIMEOUT.
 Unusable and duplicate inputs use up budget and are not replaced. A submission
 is rejected if the checker rejects it or if it fails on any usable extra input.
@@ -99,6 +99,44 @@ def score_draws(task: Task, cand: Candidate,
             failing=bad[0] if bad else None))
     capped = sum(s == "timeout" for _, s in verdict.values()) >= MAX_TIMEOUTS
     return out, capped
+
+
+EDGE_KINDS = ("empty", "one", "duplicates", "zero", "negative", "large")
+LARGE = (10**18, 10**9, 10**6, 1000, 100)
+
+
+def _edges(value, kind: str) -> list:
+    """Edge versions of one value, the boldest first."""
+    if type(value) is int:
+        return {"zero": [0], "negative": [-1], "large": list(LARGE)}.get(kind, [])
+    if not isinstance(value, (str, list)) or not value:
+        return []
+    if kind == "empty":
+        return [value[:0]]
+    if kind == "one":
+        return [value[:1]]
+    if kind == "duplicates":
+        return [value[:1] * max(2, len(value))]
+    long = [value * 200, value * 20] if kind == "large" else []
+    inner = [] if isinstance(value, str) else [[v, *value[1:]] for v in _edges(value[0], kind)]
+    return inner + long
+
+
+def edge_draw(task: Task) -> list[tuple]:
+    """Up to BUDGET simple edge cases, the same for every submission to a task.
+
+    Takes the first visible example and changes one argument at a time, in the
+    order of EDGE_KINDS. Inputs that the task doesn't allow are skipped, as a
+    person who knows the spec would do. It sees no submission and no label.
+    """
+    base = task.visible[0][0]
+    found: list[tuple] = []
+    for kind in EDGE_KINDS:
+        for i, value in enumerate(base):
+            tries = [(*base[:i], v, *base[i + 1:]) for v in _edges(value, kind)]
+            new = [a for a, good in zip(tries, usable(task, tries)) if good and a not in found]
+            found += new[:1]
+    return found[:BUDGET]
 
 
 def random_draws(task: Task, seeds: int = RANDOM_SEEDS) -> list[list[tuple]]:

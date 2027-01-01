@@ -62,18 +62,88 @@
         "total": 40,
         "rate": 0.025
       }
+    },
+    "checker_edge5": {
+      "false_pass": {
+        "count": 23.0,
+        "total": 60,
+        "rate": 0.38333333333333336
+      },
+      "false_reject": {
+        "count": 1.0,
+        "total": 40,
+        "rate": 0.025
+      }
+    },
+    "checker_model5": {
+      "false_pass": {
+        "count": 0.0,
+        "total": 60,
+        "rate": 0.0,
+        "by_repeat": [
+          0.0
+        ]
+      },
+      "false_reject": {
+        "count": 1.0,
+        "total": 40,
+        "rate": 0.025,
+        "by_repeat": [
+          1.0
+        ]
+      }
     }
   },
-  "false_pass_gain": null,
-  "extra_false_rejects": null,
+  "false_pass_gain": {
+    "diff": 0.29075,
+    "low": 0.18129330065359478,
+    "high": 0.3902942273924495,
+    "tasks": 20,
+    "tasks_above_zero": 14
+  },
+  "extra_false_rejects": {
+    "hidden_checker": {
+      "diff": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "tasks": 20,
+      "tasks_above_zero": 0,
+      "zero_event_task_bound": 0.13910834066826516
+    },
+    "checker_random5": {
+      "diff": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "tasks": 20,
+      "tasks_above_zero": 0,
+      "zero_event_task_bound": 0.13910834066826516
+    }
+  },
+  "gain_over_edge": {
+    "diff": 0.38333333333333336,
+    "low": 0.2553087192323738,
+    "high": 0.49057461406518,
+    "tasks": 20,
+    "tasks_above_zero": 12
+  },
   "meta": {
     "split": "dev",
-    "commit": "d8ef96c",
-    "python": "3.13.5",
+    "commit": "9f38ff3",
+    "python": "3.13.17",
     "budget": 5,
     "random_seeds": 200,
     "repeats": 1,
-    "prompt_version": null,
-    "model_usage": null
+    "prompt_version": "v1",
+    "model_usage": {
+      "calls": 65,
+      "errors": 0,
+      "cost_usd": 1.1574879999999999,
+      "latency_s": 395.815,
+      "input_tokens": 122072,
+      "output_tokens": 33460,
+      "models": [
+        "claude-opus-5-5"
+      ]
+    }
   }
 }

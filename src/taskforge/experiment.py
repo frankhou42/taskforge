@@ -18,9 +18,10 @@ from dataclasses import asdict
 from pathlib import Path
 
 from . import families, manifest, propose, stats
+from .claude_code import ClaudeCode
 from .core import Candidate, Task
 from .evaluate import grade_all
-from .extra import BUDGET, RANDOM_SEEDS, parse_args, random_draws, score_draws
+from .extra import BUDGET, RANDOM_SEEDS, edge_draw, parse_args, random_draws, score_draws
 from .tasks import DEV_TASKS
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -64,7 +65,7 @@ def run_arms(tasks: list[Task], responses: dict | None, repeats: int,
 
         def extended(tc: tuple[Task, Candidate]):
             t, c = tc
-            arms = {"checker_random5": random_draws(t)}
+            arms = {"checker_random5": random_draws(t), "checker_edge5": [edge_draw(t)]}
             if responses is not None:
                 arms["checker_model5"] = []
                 for rep in range(repeats):
@@ -80,7 +81,7 @@ def run_arms(tasks: list[Task], responses: dict | None, repeats: int,
                     accepts = [float(d.accepted) for d in res]
                     log_row = {"task": t.id, "candidate": c.id, "label": c.label,
                                "arm": arm, "capped": capped}
-                    if arm == "checker_model5":
+                    if arm != "checker_random5":
                         log_row["draws"] = [asdict(d) for d in res]
                     else:
                         log_row["reject_rate"] = 1 - sum(accepts) / len(accepts)
@@ -129,7 +130,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--out", type=Path, help="default: results/experiment_{dev,holdout}")
     ap.add_argument("--version", default="v1", help="prompt version")
     ap.add_argument("--repeats", type=int)
-    ap.add_argument("--max-usd", type=float, default=10.0, help="hard spending cap")
+    ap.add_argument("--max-usd", type=float, default=10.0,
+                    help="hard spending cap; with claude-code, at API list prices")
+    ap.add_argument("--via", choices=["api", "claude-code"], default="api",
+                    help="claude-code uses the signed-in Claude plan instead of an API key")
     args = ap.parse_args(argv)
 
     split = "holdout" if args.holdout else "dev"
@@ -145,8 +149,9 @@ def main(argv: list[str] | None = None) -> int:
                          if v.grader == "hidden_checker" and v.passed}
         todo = [(t, c) for t in tasks for c in t.candidates if (t.id, c.id) in survivors]
         print(f"{len(todo)} submissions pass the checker x {repeats} repeat(s)")
+        client = ClaudeCode() if args.via == "claude-code" else None
         print(json.dumps(propose.propose(todo, recorded, repeats, args.version,
-                                         args.max_usd), indent=2))
+                                         args.max_usd, client=client), indent=2))
         return 0
 
     responses = usage = None

@@ -1,4 +1,4 @@
-"""Blind label review by a second person.
+"""Blind label review by a second reviewer.
 
     python -m taskforge.review make --out ../label-review       # sheet + answer file
     python -m taskforge.review score ../label-review/answers.csv
@@ -32,6 +32,8 @@ INTRO = """# Label review
 - **correct**: it gives a right answer for every input the spec allows
 - **buggy**: there is an allowed input where it does not
 - **unclear**: the spec can be read both ways. Say how in the comment
+
+Slowness, or hitting a limit of Python itself on a huge input (recursion depth, float overflow, digits in `int()`), is not a bug unless the spec sets a limit.
 
 Write your answers in `answers.csv`. For **buggy**, add a failing input if you can, written as a Python tuple of arguments, such as `([1, 2], 3)`. You may run the code. Please don't open the TaskForge repo or ask an AI model until you have finished: both would give you the answers.
 """

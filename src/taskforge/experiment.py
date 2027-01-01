@@ -20,7 +20,7 @@ from pathlib import Path
 from . import families, manifest, propose, stats
 from .core import Candidate, Task
 from .evaluate import grade_all
-from .extra import BUDGET, RANDOM_SEEDS, parse_args, random_draws, score_draws
+from .extra import BUDGET, RANDOM_SEEDS, edge_draw, parse_args, random_draws, score_draws
 from .tasks import DEV_TASKS
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -64,7 +64,7 @@ def run_arms(tasks: list[Task], responses: dict | None, repeats: int,
 
         def extended(tc: tuple[Task, Candidate]):
             t, c = tc
-            arms = {"checker_random5": random_draws(t)}
+            arms = {"checker_random5": random_draws(t), "checker_edge5": [edge_draw(t)]}
             if responses is not None:
                 arms["checker_model5"] = []
                 for rep in range(repeats):
@@ -80,7 +80,7 @@ def run_arms(tasks: list[Task], responses: dict | None, repeats: int,
                     accepts = [float(d.accepted) for d in res]
                     log_row = {"task": t.id, "candidate": c.id, "label": c.label,
                                "arm": arm, "capped": capped}
-                    if arm == "checker_model5":
+                    if arm != "checker_random5":
                         log_row["draws"] = [asdict(d) for d in res]
                     else:
                         log_row["reject_rate"] = 1 - sum(accepts) / len(accepts)

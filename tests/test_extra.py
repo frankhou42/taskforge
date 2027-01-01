@@ -4,7 +4,7 @@ import random
 import pytest
 
 from taskforge.core import Candidate
-from taskforge.extra import (BUDGET, parse_args, passes_checker, random_draws,
+from taskforge.extra import (BUDGET, edge_draw, parse_args, passes_checker, random_draws,
                              score_draws, usable)
 from taskforge.tasks import ALL_TASKS, DEV_TASKS, dev
 
@@ -90,3 +90,19 @@ def test_random_draws_are_reproducible():
     t = T["top_k"]
     assert random_draws(t, 3) == random_draws(t, 3)
     assert [len(d) for d in random_draws(t, 3)] == [BUDGET] * 3
+
+
+@pytest.mark.parametrize("task", DEV_TASKS, ids=lambda t: t.id)
+def test_edge_inputs_are_allowed_distinct_and_within_budget(task):
+    got = edge_draw(task)
+    # No simple change to '1h30m' is a legal duration, so that task gets none.
+    assert (len(got) == 0) == (task.id == "parse_duration")
+    assert len(got) <= BUDGET and all(usable(task, got))
+    assert len({repr(a) for a in got}) == len(got)
+    assert got == edge_draw(task)
+
+
+def test_edge_inputs_by_hand():
+    assert edge_draw(T["second_largest"])[:4] == [([],), ([3],), ([3, 3, 3],), ([0, 1, 2],)]
+    assert edge_draw(T["chunk"])[:3] == [([], 2), ([1], 2), ([1, 1, 1, 1], 2)]
+    assert all(k > 0 for _, k in edge_draw(T["chunk"]))  # k = 0 is not allowed, so it is skipped

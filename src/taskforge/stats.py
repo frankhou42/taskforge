@@ -14,9 +14,9 @@ import math
 import random
 
 ARMS = ["examples_only", "hidden_exact", "hidden_repr", "hidden_checker",
-        "checker_random5", "checker_model5"]
+        "checker_random5", "checker_edge5", "checker_model5"]
 REQUIRED = ["hidden_checker", "checker_random5"]
-EXTENDED = ["checker_random5", "checker_model5"]
+EXTENDED = ["checker_random5", "checker_edge5", "checker_model5"]
 
 PASS_GAIN = 0.10  # fewer false passes than checker_random5
 STRETCH_GAIN = 0.15
@@ -126,6 +126,8 @@ def analyze(rows, seed: int = 0, draws: int = 10_000) -> dict:
     if model is None:
         return out
     out["false_pass_gain"] = _paired(by_arm["checker_random5"], model, "buggy", seed, draws)
+    if "checker_edge5" in by_arm:  # secondary: it never decides the outcome
+        out["gain_over_edge"] = _paired(by_arm["checker_edge5"], model, "buggy", seed, draws)
     out["extra_false_rejects"] = {}
     for name in REQUIRED:
         d = _paired(model, by_arm[name], "correct", seed, draws)
@@ -214,6 +216,9 @@ def render_markdown(result: dict, title: str, evidence: bool) -> str:
     rejects = result["extra_false_rejects"]
     L += ["| Paired difference, in points | Estimate | 95% interval |", "|---|---:|---:|",
           row("False passes avoided by the model arm vs. `checker_random5`", gain)]
+    if "gain_over_edge" in result:
+        L.append(row("False passes avoided by the model arm vs. `checker_edge5` (secondary)",
+                     result["gain_over_edge"]))
     L += [row(f"Extra false rejects vs. `{n}`", d) for n, d in rejects.items()]
     L += ["", f"Intervals resample whole tasks ({result['draws']:,} draws, "
               f"seed {result['seed']})."]

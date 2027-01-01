@@ -61,7 +61,7 @@ def family_of(task: Task, cand: Candidate) -> str | None:
 
 def render(tasks: list[Task], rows: list[dict]) -> str:
     """Markdown: bugs caught per family and arm, then the bugs still missed."""
-    arms = [a for a in ("hidden_checker", "checker_random5", "checker_model5")
+    arms = [a for a in ("hidden_checker", "checker_random5", "checker_edge5", "checker_model5")
             if any(r["arm"] == a for r in rows)]
     accept = {(r["task"], r["candidate"], r["arm"]): r["accept"] for r in rows}
     bugs = [(t, c, family_of(t, c)) for t in tasks for c in t.candidates

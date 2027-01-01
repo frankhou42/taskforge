@@ -126,3 +126,14 @@ def test_markdown_gives_a_verdict_only_for_evidence():
     assert "has not been run" in render_markdown(no_model, "T", evidence=True)
     with pytest.raises(ValueError):
         outcome(no_model)
+
+
+def test_edge_arm_is_compared_but_never_decides():
+    arms = ("hidden_checker", "checker_random5", "checker_edge5", "checker_model5")
+    cands = []
+    for i in range(20):  # the model beats random on every task, and ties with the edge cases
+        cands += [(f"t{i}", "b", "buggy", 1, 1, 0, 0), (f"t{i}", "c", "correct", 1, 1, 1, 1)]
+    r = analyze(rows_for(cands, arms), draws=200)
+    assert r["false_pass_gain"]["diff"] == 1 and r["gain_over_edge"]["diff"] == 0
+    assert outcome(r) == "stretch"
+    assert "vs. `checker_edge5` (secondary) | +0.0" in render_markdown(r, "T", evidence=True)

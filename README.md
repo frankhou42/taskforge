@@ -85,7 +85,7 @@ Each candidate runs in a separate Python process with a per-call `SIGALRM` timeo
 
 ## Next: do model-proposed tests beat random ones?
 
-[DESIGN.md](DESIGN.md) is the protocol for an experiment on a private holdout. It has not been run yet. The holdout is written by another company's LLM, not by a person, and DESIGN.md says what that weakens. The model arm needs paid calls.
+[DESIGN.md](DESIGN.md) is the protocol for an experiment on a private holdout. It has not been run yet. The holdout is written by another company's LLM, not by a person, and DESIGN.md says what that weakens. The model arm runs through Claude Code.
 
 The random arm and a secondary arm of simple edge cases (empty, one item, duplicates, zero, negative, very large) have been run on the 20 development tasks. They were used to build the method, so this is a guide to what to look for, not a result. Bugs caught, by kind of mistake:
 
@@ -103,7 +103,8 @@ The simple edge cases catch 3 bugs that the checker misses, and random inputs ca
 
 ```sh
 uv run python -m taskforge.experiment score                              # checker, random and edge-case arms, no network
-uv run --extra experiment python -m taskforge.experiment propose --max-usd 10   # model arm, costs money
+uv run python -m taskforge.experiment propose --via claude-code          # model arm, with your Claude plan
+uv run --extra experiment python -m taskforge.experiment propose --max-usd 10   # the same through the API, costs money
 uv run python -m taskforge.manifest PATH                                 # check a holdout (see HOLDOUT.md)
 uv run python -m taskforge.review make --out ../label-review             # 24 specs and submissions, no labels
 uv run python -m taskforge.review score ../label-review/answers.csv      # compare the answers with the labels

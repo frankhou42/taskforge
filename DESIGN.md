@@ -101,6 +101,8 @@ One repeat per submission is run on development data. At most 3 prompt versions 
 
 The model is `claude-opus-5-5` at `medium` effort. If it refuses, no other model steps in, because that would no longer test the pinned model. The submission simply gets no extra inputs. Spending is capped in code, at $10 by default.
 
+Calls go through the Claude Code CLI, signed in with the owner's Claude plan, because there is no API account to bill. Each call starts in an empty folder with this project's system prompt and without tools, settings, memory or earlier messages. Claude Code still adds some text of its own, so the results are for this model through Claude Code. Costs are reported at API list prices. If the plan's limit is reached, the run stops and continues later with the calls that are missing.
+
 ## Analysis
 
 - Primary outcome: false-pass rate of `checker_random5` minus `checker_model5`.

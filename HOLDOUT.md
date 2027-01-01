@@ -2,6 +2,8 @@
 
 Thank you for helping. This page is all you need to read.
 
+> This page was written for a person. For the current holdout an LLM does the writing, and every rule below applies except the one against AI. See [DESIGN.md](DESIGN.md).
+
 ## What it is for
 
 TaskForge measures how often automatic graders accept wrong code and reject right code. The next experiment asks whether test inputs suggested by an AI model catch more bugs than random ones. That is only a fair test on tasks that neither the project's author nor an AI model has seen. You write those tasks.

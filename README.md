@@ -1,6 +1,6 @@
 # TaskForge
 
-A small benchmark for **graders**, not for solvers. It contains 15 Python coding tasks and 60 candidate answers, each individually labeled correct or buggy. Claude, an AI model, wrote the tasks, candidates, labels and code; the automated checks below test the labels, but no person has reviewed them yet. Four common ways of grading code are run over every candidate, and their verdicts are compared with the labels. The output answers two questions for each grader: which buggy answers did it let through, and which correct answers did it reject?
+A small benchmark for **graders**, not for solvers. It contains 15 Python coding tasks and 60 candidate answers, each individually labeled correct or buggy. Claude, an AI model, wrote the tasks, candidates, labels and code; the automated checks below test the labels, and two LLMs reviewed a sample of them blind ([results](results/label_review/README.md)). No person has reviewed them. Four common ways of grading code are run over every candidate, and their verdicts are compared with the labels. The output answers two questions for each grader: which buggy answers did it let through, and which correct answers did it reject?
 
 ```
 $ uv run taskforge
@@ -85,30 +85,31 @@ Each candidate runs in a separate Python process with a per-call `SIGALRM` timeo
 
 ## Next: do model-proposed tests beat random ones?
 
-[DESIGN.md](DESIGN.md) is the protocol for an experiment on a private holdout. It has not been run yet. It needs tasks written by people outside this project ([HOLDOUT.md](HOLDOUT.md)), a person to review the labels, and paid model calls.
+[DESIGN.md](DESIGN.md) is the protocol for an experiment on a private holdout. It has not been run yet. The holdout is written by another company's LLM, not by a person, and DESIGN.md says what that weakens. The model arm needs paid calls.
 
-The random arm has been run on the 20 development tasks. They were used to build the method, so this is a guide to what to look for, not a result. Bugs caught, by kind of mistake:
+The random arm and a secondary arm of simple edge cases (empty, one item, duplicates, zero, negative, very large) have been run on the 20 development tasks. They were used to build the method, so this is a guide to what to look for, not a result. Bugs caught, by kind of mistake:
 
-| Kind | Bugs | Checker | Checker + 5 random inputs |
-|---|---:|---:|---:|
-| boundary | 12 | 9 | 10.5 |
-| ordering | 5 | 5 | 5 |
-| partial (handles only some allowed inputs) | 22 | 8 | 13.9 |
-| numeric | 9 | 3 | **3** |
-| mutation | 2 | 2 | 2 |
-| algorithm | 10 | 7 | 8.2 |
+| Kind | Bugs | Checker | + 5 random inputs | + up to 5 edge cases |
+|---|---:|---:|---:|---:|
+| boundary | 12 | 9 | 10.5 | 10 |
+| ordering | 5 | 5 | 5 | 5 |
+| partial (handles only some allowed inputs) | 22 | 8 | 13.9 | 8 |
+| numeric | 9 | 3 | **3** | 4 |
+| mutation | 2 | 2 | 2 | 2 |
+| algorithm | 10 | 7 | 8.2 | 8 |
+| **all** | 60 | 34 | 42.6 | 37 |
 
-Random inputs help most with partial implementations and not at all with numeric bugs, which need one particular value: `fib(71)`, a version component of 1000 or more, `243` in base 3. A model that reads the code has the most room to help there. All the misses, each with an input that exposes it, are in [`results/experiment_dev/report.md`](results/experiment_dev/report.md). Claude assigned the kinds, and nobody has reviewed them.
+The simple edge cases catch 3 bugs that the checker misses, and random inputs catch 8.6 on average. Random inputs help most with partial implementations and not at all with numeric bugs, which need one particular value: `fib(71)`, a version component of 1000 or more, `243` in base 3. A model that reads the code has the most room to help there. All the misses, each with an input that exposes it, are in [`results/experiment_dev/report.md`](results/experiment_dev/report.md). Claude assigned the kinds, and nobody has reviewed them.
 
 ```sh
-uv run python -m taskforge.experiment score                              # checker and random arms, no network
+uv run python -m taskforge.experiment score                              # checker, random and edge-case arms, no network
 uv run --extra experiment python -m taskforge.experiment propose --max-usd 10   # model arm, costs money
 uv run python -m taskforge.manifest PATH                                 # check a holdout (see HOLDOUT.md)
 uv run python -m taskforge.review make --out ../label-review             # 24 specs and submissions, no labels
-uv run python -m taskforge.review score ../label-review/answers.csv      # compare a person's answers with the labels
+uv run python -m taskforge.review score ../label-review/answers.csv      # compare the answers with the labels
 ```
 
-`review` is for the second person. The sheet leaves out submission names, notes and labels. The score lists every disagreement and every spec the reviewer found unclear, and runs the failing inputs they give.
+`review` is for a second reviewer, a person or an LLM. The sheet leaves out submission names, notes and labels. The score lists every disagreement and every spec the reviewer found unclear, and runs the failing inputs they give.
 
 ## Run it
 
@@ -129,7 +130,7 @@ src/taskforge/graders.py      the four graders + validity function
 src/taskforge/evaluate.py     sanity checks, label oracle, double grading run
 src/taskforge/__main__.py     CLI and report writer
 src/taskforge/families.py     kinds of mistakes, and catch rates per kind
-src/taskforge/review.py       blind label review by a second person
+src/taskforge/review.py       blind label review by a second reviewer
 src/taskforge/tasks/*.py      the 15 tasks, 5 development tasks and the timed Fibonacci variant, with candidates, notes, witnesses
 tests/test_harness.py         tests for the harness itself
 ```

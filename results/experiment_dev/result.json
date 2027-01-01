@@ -62,14 +62,26 @@
         "total": 40,
         "rate": 0.025
       }
+    },
+    "checker_edge5": {
+      "false_pass": {
+        "count": 23.0,
+        "total": 60,
+        "rate": 0.38333333333333336
+      },
+      "false_reject": {
+        "count": 1.0,
+        "total": 40,
+        "rate": 0.025
+      }
     }
   },
   "false_pass_gain": null,
   "extra_false_rejects": null,
   "meta": {
     "split": "dev",
-    "commit": "d8ef96c",
-    "python": "3.13.5",
+    "commit": "cb3051b",
+    "python": "3.13.17",
     "budget": 5,
     "random_seeds": 200,
     "repeats": 1,
